@@ -31,4 +31,4 @@ Open Google and Search
 
 * [CSS Selector](https://github.com/daniel-qa/RobotFramework/wiki/CSS-Selector)
 
-* [Click]()
+* [Click](https://github.com/daniel-qa/RobotFramework/wiki/Click)
