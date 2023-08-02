@@ -27,3 +27,5 @@ Open Google and Search
 * [Click](https://github.com/daniel-qa/RobotFramework/wiki/Click)
 
 * [導向網頁測試](https://github.com/daniel-qa/RobotFramework/wiki/%E5%B0%8E%E5%90%91%E7%B6%B2%E9%A0%81%E6%B8%AC%E8%A9%A6)
+
+* [驗證網頁元件]()
