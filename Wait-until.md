@@ -1,5 +1,11 @@
 https://ithelp.ithome.com.tw/articles/10296531?sc=iThelpR
 
+* Wait Until Element Is Visible  
+
+```
+Wait Until Element Is Visible  xpath=//div[@class="a4bIc"]/input
+```
+
 
 
 ```
