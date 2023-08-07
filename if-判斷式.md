@@ -17,7 +17,8 @@ Example Test
     Log    End of test
 ```
 
-＊ if 執行多行
+* if 執行多行
+
 > 需另外定義 keywork
 ```
 *** Settings ***
