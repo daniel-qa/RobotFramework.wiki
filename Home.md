@@ -31,3 +31,5 @@ Open Google and Search
 * [驗證網頁元件](https://github.com/daniel-qa/RobotFramework/wiki/%E9%A9%97%E8%AD%89%E7%B6%B2%E9%A0%81%E5%85%83%E4%BB%B6)
 
 * [if 判斷式](https://github.com/daniel-qa/RobotFramework/wiki/if-%E5%88%A4%E6%96%B7%E5%BC%8F)
+
+* [Wait until]()
