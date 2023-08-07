@@ -8,7 +8,7 @@ Wait Until Element Is Visible  xpath=//div[@class="a4bIc"]/input
 
 * Wait Until Page Contains Element
 ```
-xpath://div[@id="header"]//span[contains(text(), "text")] 
+Wait until Page Contains Element  xpath://div[@id="header"]//span[contains(text(), "text")]  
 ```
 
 
