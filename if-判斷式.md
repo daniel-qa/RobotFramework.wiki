@@ -16,3 +16,26 @@ Example Test
     
     Log    End of test
 ```
+
+＊if 執行多行
+> 需另外定義 keywork
+```
+*** Settings ***
+Library    SeleniumLibrary
+
+*** Test Cases ***
+Example Test
+    Open Browser    https://www.example.com    chrome
+    ${condition}    Set Variable    True
+    Run Keyword If    '${condition}' == 'True'    Execute Multiple Steps
+    Log    End of test
+    Close Browser
+
+*** Keywords ***
+Execute Multiple Steps
+    [Documentation]    This keyword performs multiple steps if condition is True
+    Click Element    id=button_id
+    Input Text    id=input_field_id    Hello, Robot Framework
+    Submit Form
+    Log    Multiple steps were executed
+```
