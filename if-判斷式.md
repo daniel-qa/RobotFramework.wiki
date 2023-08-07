@@ -14,5 +14,5 @@ Example Test
     Run Keyword If    '${condition}' == 'True'    Log    This keyword was True
     ...    ELSE    Log    This keyword was False
     
-	Log    End of test
+    Log    End of test
 ```
