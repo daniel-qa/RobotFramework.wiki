@@ -32,4 +32,4 @@ Open Google and Search
 
 * [if 判斷式](https://github.com/daniel-qa/RobotFramework/wiki/if-%E5%88%A4%E6%96%B7%E5%BC%8F)
 
-* [Wait until]()
+* [Wait until](https://github.com/daniel-qa/RobotFramework/wiki/Wait-until)
