@@ -56,7 +56,7 @@ Example Test
 
 Resource    ExternalKeywords.robot         # 當前目錄
 
-Resource    Resources/Subdirectory/ExternalKeywords.robot    # 子目錄
+Resource    Resources\\Subdirectory\\ExternalKeywords.robot    # 子目錄
 
 Resource    ${CURDIR}\\ExternalKeywords.robot    # 使用 ${CURDIR}，取得當下路徑的完整目錄
 
