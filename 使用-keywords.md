@@ -1,6 +1,6 @@
 ## 使用 keywords
 
-Robot Framework 允许你为关键字参数设置默认值。这使得你可以在调用关键字时，选择性地提供参数值，如果不提供，将会使用默认值。
+Robot Framework 允许你**为关键字参数设置默认值**，如果**不提供，将会使用默认值**。
 ```
 *** Keywords ***
 Multiply Numbers
