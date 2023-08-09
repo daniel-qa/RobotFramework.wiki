@@ -43,7 +43,7 @@ Resource    登入_Resource.robot
 Example Test
 	demotest
 	登入
-        ${LOGIN_URL}=    Set Variable    https://www.teammodel.net
+        ${LOGIN_URL}=    Set Variable    https://myurl.net
 	登入    ${LOGIN_URL}
 ```
 
