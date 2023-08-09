@@ -19,7 +19,8 @@ ${PASSWORD}       guest
 *** Keywords ***
 登入
     [Documentation]    執行登入動作
-    Open Browser    ${LOGIN_URL}    chrome
+    [Arguments]    ${url}=${LOGIN_URL}
+    Open Browser    ${url}    chrome
     Maximize Browser Window
     Sleep    5s
     Click Element     xpath=//img[contains(@src,'/img/icon_teacher')]
