@@ -4,6 +4,34 @@
 
 这是因为资源文件的主要目的是存储可重用的关键字，以便在不同的测试套件中引用和调用。
 
+* Resource 文件範本
+```
+*** Settings ***
+Documentation     登入
+Library           SeleniumLibrary
+
+*** Variables ***
+${LOGIN_URL}      https://url.net
+${USERNAME}       guest
+${PASSWORD}       guest
+
+*** Keywords ***
+登入
+    [Documentation]    執行登入動作
+    Open Browser    ${LOGIN_URL}    chrome
+    Maximize Browser Window
+	Sleep    5s
+	Click Element    xpath=//img[contains(@src,'/img/icon_teacher')]
+    Input Text    id=tmdID    ${USERNAME}
+    Input Password    id=tmdpw    ${PASSWORD}
+    Click Element    xpath=//div[@id='login']/div[3]/div/div[2]/form/div[2]/div/div/span/i
+    #Element Should Be Visible    xpath=//div[contains(text(),'Welcome')]
+
+demotest
+    [Documentation]    Resource Test
+    Log    Resource test
+```
+
 
 **${CURDIR}** 是Robot Framework内置的变量，用于表示当前目录。
 
