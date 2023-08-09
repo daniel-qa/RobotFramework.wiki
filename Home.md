@@ -35,3 +35,5 @@ Open Google and Search
 * [Wait until](https://github.com/daniel-qa/RobotFramework/wiki/Wait-until)
 
 * [檔案上傳](https://github.com/daniel-qa/RobotFramework/wiki/%E6%AA%94%E6%A1%88%E4%B8%8A%E5%82%B3)
+
+* [執行 javascript](https://github.com/daniel-qa/RobotFramework/wiki/%E5%9F%B7%E8%A1%8C-javascript)
