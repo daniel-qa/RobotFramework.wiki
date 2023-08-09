@@ -40,4 +40,4 @@ Open Google and Search
 
 * [使用keywords]()
 
-* [使用 Resource]()
+* [使用 Resource](https://github.com/daniel-qa/RobotFramework/wiki/%E4%BD%BF%E7%94%A8-Resource)
