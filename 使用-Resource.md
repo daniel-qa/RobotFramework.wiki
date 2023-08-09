@@ -1,5 +1,5 @@
 
-${CURDIR}是Robot Framework内置的变量，用于表示当前目录。
+**${CURDIR}** 是Robot Framework内置的变量，用于表示当前目录。
 
 ```
 *** Variables ***
