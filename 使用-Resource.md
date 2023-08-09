@@ -21,11 +21,11 @@ ${PASSWORD}       guest
     [Documentation]    執行登入動作
     Open Browser    ${LOGIN_URL}    chrome
     Maximize Browser Window
-	Sleep    5s
-	Click Element    xpath=//img[contains(@src,'/img/icon_teacher')]
-    Input Text    id=tmdID    ${USERNAME}
+    Sleep    5s
+    Click Element     xpath=//img[contains(@src,'/img/icon_teacher')]
+    Input Text        id=tmdID    ${USERNAME}
     Input Password    id=tmdpw    ${PASSWORD}
-    Click Element    xpath=//div[@id='login']/div[3]/div/div[2]/form/div[2]/div/div/span/i
+    Click Element     xpath=//div[@id='login']/div[3]/div/div[2]/form/div[2]/div/div/span/i
     #Element Should Be Visible    xpath=//div[contains(text(),'Welcome')]
 
 demotest
