@@ -1,1 +1,40 @@
-使用keywords
+## 使用keywords
+
+* 创建一个名为 "CalculatorKeywords" 的关键字文件（例如：CalculatorKeywords.robot）：
+```
+*** Settings ***
+Library           OperatingSystem
+
+*** Keywords ***
+Add
+    [Arguments]    ${a}    ${b}
+    ${result} =    Evaluate    ${a} + ${b}
+    [Return]    ${result}
+
+Subtract
+    [Arguments]    ${a}    ${b}
+    ${result} =    Evaluate    ${a} - ${b}
+    [Return]    ${result}
+```
+在这个例子中，我们定义了两个关键字：Add 和 Subtract，它们分别执行加法和减法操作。
+
+* 创建一个测试用例文件（例如：TestCalculator.robot）：
+```
+*** Settings ***
+Documentation    Example Test Cases for Calculator
+Library          CalculatorKeywords
+
+*** Test Cases ***
+Addition Test
+    ${sum} =    Add    5    3
+    Should Be Equal As Integers    ${sum}    8
+
+Subtraction Test
+    ${diff} =    Subtract    10    4
+    Should Be Equal As Integers    ${diff}    6
+```
+在这个测试用例文件中，我们**首先导入了之前定义的 CalculatorKeywords 库**。
+
+然后，我们编写了两个测试用例：**Addition Test 和 Subtraction Test**，它们分别调用了我们定义的关键字来执行加法和减法操作，
+
+并且**使用了 Should Be Equal As Integers 关键字来断言结果是否正确**。
