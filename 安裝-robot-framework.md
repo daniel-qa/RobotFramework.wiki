@@ -12,3 +12,8 @@ chromedriver.exe 仅需放到Chrome浏览器安装目录下面。
 ```
 pip install robotframework
 ```
+
+* 安裝 seleniumlibrary
+```
+pip install robotframework-seleniumlibrary
+```
