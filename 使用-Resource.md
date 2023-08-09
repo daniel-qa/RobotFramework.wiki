@@ -47,30 +47,20 @@ Example Test
 
 **${CURDIR}** 是Robot Framework内置的变量，用于表示当前目录。
 
+
+
+### 使用相對路徑
+
 ```
 *** Settings ***
-Resource    ${CURDIR}\\ExternalKeywords.robot
-#D:\\Code\\IES5_Autotest\\robot_framework\\ExternalKeywords.robot
+
+Resource    ExternalKeywords.robot         # 當前目錄
+
+Resource    Resources/Subdirectory/ExternalKeywords.robot    # 子目錄
+
+Resource    ${CURDIR}\\ExternalKeywords.robot    # 使用 ${CURDIR}，取得當下路徑的完整目錄
+
 ```
 
 
-* Ex
-```
-*** Variables ***
-${CURRENT_DIRECTORY}  ${CURDIR}
-
-*** Keywords ***
-Print Current Directory
-    Log  Current directory: ${CURRENT_DIRECTORY}
-```
-
-* 使用 Resource
-```
-*** Settings ***
-Resource  my_resource.robot
-
-*** Test Cases ***
-Example Test
-    Print Current Directory
-```
 
