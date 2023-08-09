@@ -5,6 +5,7 @@
 这是因为资源文件的主要目的是存储可重用的关键字，以便在不同的测试套件中引用和调用。
 
 * Resource 文件範本
+> 登入_Resource.robot
 ```
 *** Settings ***
 Documentation     登入
@@ -30,6 +31,17 @@ ${PASSWORD}       guest
 demotest
     [Documentation]    Resource Test
     Log    Resource test
+```
+* 呼叫 Resource 文件
+> main.robot
+```
+*** Settings ***
+Resource    登入_Resource.robot
+
+*** Test Cases ***
+Example Test
+	demotest
+	登入
 ```
 
 
