@@ -1,5 +1,15 @@
 ## 使用 keywords
 
+Robot Framework 允许你为关键字参数设置默认值。这使得你可以在调用关键字时，选择性地提供参数值，如果不提供，将会使用默认值。
+```
+*** Keywords ***
+Multiply Numbers
+    [Arguments]    ${a}=2    ${b}=3
+    ${product} =    Evaluate    ${a} * ${b}
+    [Return]    ${product}
+```
+
+
 * 创建一个名为 "CalculatorKeywords" 的关键字文件（例如：CalculatorKeywords.robot）：
 ```
 *** Settings ***
