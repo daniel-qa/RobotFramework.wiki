@@ -7,7 +7,7 @@
 *** Variables ***
 ${LOGIN_URL}      https://www.google.com
 
-#*** Test Cases ***
+*** Test Cases ***
 Example Test    
 	登入    https://mynet.net
 
