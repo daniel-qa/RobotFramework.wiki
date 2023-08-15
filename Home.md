@@ -41,3 +41,5 @@ Open Google and Search
 * [使用 keywords](https://github.com/daniel-qa/RobotFramework/wiki/%E4%BD%BF%E7%94%A8-keywords)
 
 * [使用 Resource](https://github.com/daniel-qa/RobotFramework/wiki/%E4%BD%BF%E7%94%A8-Resource)
+
+* [取得元件屬性]()
