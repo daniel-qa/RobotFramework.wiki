@@ -1,5 +1,22 @@
 ## 使用 keywords，Arguments
 
+* EX
+
+
+```
+*** Variables ***
+${LOGIN_URL}      https://www.google.com
+
+#*** Test Cases ***
+Example Test    
+	登入    https://mynet.net
+
+*** Keywords ***
+登入
+    [Arguments]    ${url}=${LOGIN_URL}
+```
+
+
 Robot Framework 允许你**为关键字参数设置默认值**，如果**不提供，将会使用默认值**。
 ```
 *** Keywords ***
