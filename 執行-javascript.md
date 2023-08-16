@@ -1,3 +1,10 @@
+### 執行 javascript
 ```
 Execute JavaScript    document.querySelector('.ivu-upload-input').value = 'D:\daniel\Pictures\Princeton.jpg';
+```
+
+### arguments[0].click()
+```
+    ${ele}    Get WebElement    css=.list-view .exercise-item .ivu-icon-md-create
+    Execute Javascript    arguments[0].click();     ARGUMENTS    ${ele} 
 ```
