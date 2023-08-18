@@ -14,6 +14,7 @@ My Test
 ```
 
 ```
+*** Keywords ***
 Search Article Template
     [Documentation]    Tempalte for search ithelp aritcle need give aritcle variable
     [Arguments]    ${article}
