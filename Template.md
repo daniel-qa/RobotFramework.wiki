@@ -9,4 +9,15 @@ My Test
     [Template]    Search Article Template
     ${articleName1}
     ${articleName2}
+
+
+
+Search Article Template
+    [Documentation]    Tempalte for search ithelp aritcle need give aritcle variable
+    [Arguments]    ${article}
+    Click Search Button
+    Input Search Content    ${article}
+    Click Article Checkbox
+    Click Submit Button
+    Verify Article Is Existing    ${article}
 ```
