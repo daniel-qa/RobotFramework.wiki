@@ -13,9 +13,8 @@ Suite Teardown    關閉Browser
 Open Google and Search
     Open Browser    https://www.google.com    chrome
     Input Text    name=q    自動化測試
-    Press Key    name=q    \\13   # \\13 對應Enter鍵
+    Press Keys    name=q    \n   # \n 對應Enter鍵
     Sleep    3s
-    Close Browser
 
 *** Keywords ***
 關閉Browser
