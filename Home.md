@@ -10,6 +10,9 @@ robot my.robot
 *** Settings ***
 Library    SeleniumLibrary
 
+Suite Setup       登入
+Suite Teardown    關閉Browser
+
 *** Test Cases ***
 Open Google and Search
     Open Browser    https://www.google.com    chrome
@@ -17,6 +20,12 @@ Open Google and Search
     Press Key    name=q    \\13   # \\13 對應Enter鍵
     Sleep    3s
     Close Browser
+
+*** Keywords ***
+關閉Browser
+    [Documentation]    關閉Browser
+    Close Browser
+
 ```
 > 通常，表格的每一列的值之間應使用至少兩個空格來區分。
 
