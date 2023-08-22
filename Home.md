@@ -25,7 +25,6 @@ Open Google and Search
 關閉Browser
     [Documentation]    關閉Browser
     Close Browser
-
 ```
 > 通常，表格的每一列的值之間應使用至少兩個空格來區分。
 
