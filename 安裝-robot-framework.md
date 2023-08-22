@@ -17,3 +17,10 @@ pip install robotframework
 ```
 pip install robotframework-seleniumlibrary
 ```
+
+
+***
+* 執行
+```
+robot my.robot
+```
