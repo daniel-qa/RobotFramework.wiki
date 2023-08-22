@@ -6,7 +6,7 @@
 *** Settings ***
 Library    SeleniumLibrary
 
-Suite Setup       登入
+# Suite Setup       登入
 Suite Teardown    關閉Browser
 
 *** Test Cases ***
