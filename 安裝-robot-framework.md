@@ -20,7 +20,7 @@ pip install robotframework-seleniumlibrary
 
 
 ***
-* 執行
+* 執行 robot 腳本
 ```
 robot my.robot
 ```
