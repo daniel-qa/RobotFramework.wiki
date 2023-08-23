@@ -1,4 +1,4 @@
-## Browser 設定
+## Headless 設定
 
 * Headless 和 windows Size
 
