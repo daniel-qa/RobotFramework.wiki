@@ -24,7 +24,19 @@ Open Google in Headless Mode
 
 最後，使用 **Title Should Be** 來驗證頁面的標題是否為 "Google"，然後關閉瀏覽器。
 
+***
+* 設定 Chrome 瀏覽器的日誌級別為 1
+```
+*** Settings ***
+Library    SeleniumLibrary
 
+*** Test Cases ***
+Set Chrome Log Level
+    Open Browser    https://www.example.com    Chrome
+    Set Browser Log Level    1
+    # Your test steps here
+    Close Browser
+```
 
 ****
 
