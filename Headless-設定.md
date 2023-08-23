@@ -14,6 +14,17 @@ Open Google in Headless Mode
     Close Browser
 ```
 
+這個範例中的測試案例將在 Chrome 瀏覽器中打開 Google 首頁，並**在 headless 模式下運行**。
+
+**options=add_argument("--headless")** 這一行是用來設置 Chrome 瀏覽器的選項，將其設置為 headless 模式。
+
+我們還使用了 Maximize Browser Window 關鍵字來最大化瀏覽器窗口（即使在 headless 模式下也可以這樣做），
+
+然後使用 Sleep 來等待 2 秒，以確保頁面載入完成。
+
+最後，使用 **Title Should Be** 來驗證頁面的標題是否為 "Google"，然後關閉瀏覽器。
+
+
 
 ****
 
