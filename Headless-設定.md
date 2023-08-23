@@ -1,5 +1,22 @@
 ## Headless 設定
 
+* Demo
+```
+*** Settings ***
+Library    SeleniumLibrary
+
+*** Test Cases ***
+Open Google in Headless Mode
+    Open Browser    https://www.google.com    Chrome    options=add_argument("--headless")
+    Maximize Browser Window
+    Sleep    2s
+    Title Should Be    Google
+    Close Browser
+```
+
+
+****
+
 * Headless 和 windows Size
 
 ```
