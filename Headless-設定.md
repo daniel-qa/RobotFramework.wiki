@@ -26,17 +26,7 @@ Open Google in Headless Mode
 
 ***
 * 設定 Chrome 瀏覽器的日誌級別為 1
-```
-*** Settings ***
-Library    SeleniumLibrary
 
-*** Test Cases ***
-Set Chrome Log Level
-    Open Browser    https://www.example.com    Chrome
-    Set Browser Log Level    1
-    # Your test steps here
-    Close Browser
-```
 
 ****
 
