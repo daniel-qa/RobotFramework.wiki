@@ -8,7 +8,9 @@
 
 一些常用的插件包括 "Robot Framework Language Server" 和 "Robot Framework Intellisense"。
 
-创建 Robot Framework 项目： 在 VSCode 中，创建一个新的文件夹，用于存放你的 Robot Framework 测试项目。
+* 1. 创建 Robot Framework 项目： 
+
+在 VSCode 中，创建一个新的文件夹，用于存放你的 Robot Framework 测试项目。
 在该文件夹中，创建一个 .robot 扩展名的文件，这将是你的测试套件文件。
 
 编写测试代码： 在 .robot 文件中编写你的测试用例和关键字。你可以利用插件的自动补全功能来简化代码编写过程。
