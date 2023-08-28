@@ -29,6 +29,9 @@ Hello, World!
 * 3. 配置调试器： 在项目文件夹中创建一个 **.vscode**文件夹（如果不存在），并在其中创建一个 **launch.json**文件。在 launch.json 文件中配置调试器设置。以下是一个示例的配置：
 
 json
+
+https://forum.robotframework.org/t/configuration-of-vscode-launch-json/3924/23?page=2
+
 ```
 {
     "version": "0.2.0",
