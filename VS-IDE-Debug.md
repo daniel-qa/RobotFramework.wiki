@@ -1,12 +1,12 @@
 ### VS IDE Debug
 
-是的，Robot Framework 可以在 Visual Studio Code (VSCode) 中进行调试。VSCode 是一款流行的集成开发环境（IDE），提供了丰富的功能和插件来支持各种编程语言和框架的开发，包括 Robot Framework。
+是的，Robot Framework 可以在 Visual Studio Code (VSCode) 中进行调试。
 
 要在 VSCode 中进行 Robot Framework 的调试，你可以遵循以下步骤：
 
-安装 VSCode： 首先确保你已经安装了 Visual Studio Code。你可以从官方网站上下载并安装它。
+安装 Robot Framework 插件： 打开 VSCode，进入扩展（Extensions）市场, 
 
-安装 Robot Framework 插件： 打开 VSCode，进入扩展（Extensions）市场，搜索并安装适用于 Robot Framework 的插件。一些常用的插件包括 "Robot Framework Language Server" 和 "Robot Framework Intellisense"。
+一些常用的插件包括 "Robot Framework Language Server" 和 "Robot Framework Intellisense"。
 
 创建 Robot Framework 项目： 在 VSCode 中，创建一个新的文件夹，用于存放你的 Robot Framework 测试项目。在该文件夹中，创建一个 .robot 扩展名的文件，这将是你的测试套件文件。
 
