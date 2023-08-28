@@ -12,7 +12,15 @@
 
 在 VSCode 中，创建一个新的文件夹，用于存放你的 Robot Framework 测试项目。
 
-在该文件夹中，创建一个 .robot 扩展名的文件，这将是你的测试套件文件。
+在该文件夹中，创建一个 .robot 扩展名的文件，这将是你的测试套件文件
+
+**Hello World.robot**
+```
+*** Test Cases ***
+Hello, World!
+    Log    Hello, World!
+```
+
 
 * 2. 编写测试代码： 在 .robot 文件中编写你的测试用例和关键字。你可以利用插件的自动补全功能来简化代码编写过程。
 
