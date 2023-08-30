@@ -1,4 +1,24 @@
 
+### 檢查元件是否存在，存在則執行 Keyword
+
+```
+*** Settings ***
+Library           SeleniumLibrary
+
+*** Test Cases ***
+Check Element and Execute Keyword
+    Open Browser    https://example.com    chrome
+    ${element_present}    Run Keyword And Return Status    Page Should Contain Element    xpath=//your/xpath
+    Run Keyword If    ${element_present}    Execute Keyword    Your Keyword Here
+    Close Browser
+
+*** Keywords ***
+Your Keyword Here
+    # 在这里执行您想要的操作，例如点击、输入等
+```
+
+
+
 ```
 Run Keyword If  判斷條件  其他關鍵字  
 ...    ELSE IF   判斷條件  其他關鍵字   
