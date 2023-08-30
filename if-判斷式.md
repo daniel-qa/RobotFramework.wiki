@@ -9,7 +9,7 @@ Library           SeleniumLibrary
 Check Element and Execute Keyword
     Open Browser    https://example.com    chrome
     ${element_present}    Run Keyword And Return Status    Page Should Contain Element    xpath=//your/xpath
-    Run Keyword If    ${element_present}    Execute Keyword    Your Keyword Here
+    Run Keyword If    ${element_present}    Your Keyword Here
     Close Browser
 
 *** Keywords ***
