@@ -40,7 +40,7 @@
 
 4. **使用 Set Test Variable 关键字：**
 
-   `Set Test Variable` 关键字用于设置当前测试用例范围的变量。
+   `Set Test Variable` 关键字用于设置**当前测试用例范围的变量**。
 
    ```robotframework
    *** Test Cases ***
