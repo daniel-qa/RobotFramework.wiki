@@ -1,5 +1,8 @@
 ## List 多語系應用
 
+* [multilang_list.robot](https://github.com/daniel-qa/RobotFramework/blob/main/List/multilang_list.robot)
+
+
 在 Robot Framework 中使用 List 来实现多语言支持的示例，然后根据用户的语言偏好选择相应的 List 来显示文本内容。
 
 以下是一个简单的示例：
