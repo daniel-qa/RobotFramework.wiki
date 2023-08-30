@@ -29,7 +29,7 @@
 
 3. **使用 Set Suite Variable 或 Set Global Variable 关键字：**
 
-   `Set Suite Variable` 用于设置测试套件范围的变量，而 `Set Global Variable` 则**用于设置全局范围的变量**。
+   `Set Suite Variable` 用于设置测试套件范围的变量，而 `Set Global Variable` 则用于**设置全局范围的变量**。
 
    ```robotframework
    *** Test Cases ***
