@@ -23,3 +23,17 @@ Get Text
     ${text}    Get From List    ${texts}    ${index}
     [Return]    ${text}
 ```
+
+* 在测试用例中，你可以这样使用这些关键字来实现多语言支持：
+```
+*** Test Cases ***
+Test English Text
+    Set Language    English
+    ${text}    Get Text    0
+    Log    English Text: ${text}
+
+Test French Text
+    Set Language    French
+    ${text}    Get Text    0
+    Log    French Text: ${text}
+```
