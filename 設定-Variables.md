@@ -1,0 +1,62 @@
+## 設定 Variables
+
+在 Robot Framework 中，你可以使用多种方式来设置变量的内容值。以下是一些常见的设置变量内容值的方法：
+
+1. **使用 Variables 部分：**
+
+   在测试套件或测试用例的顶部，你可以使用 Variables 部分来设置变量的内容值。这些变量将在整个测试套件或测试用例中可用。
+
+   ```robotframework
+   *** Variables ***
+   ${variable_name}     Variable Value
+   ```
+
+   在这个例子中，`${variable_name}` 的内容被设置为 "Variable Value"。
+
+2. **使用 Set Variable 关键字：**
+
+   你可以在测试用例中使用 `Set Variable` 关键字来设置变量的内容值。
+
+   ```robotframework
+   *** Test Cases ***
+   Example Test
+       Set Variable    ${variable_name}    New Value
+   ```
+
+   这将把 `${variable_name}` 的内容设置为 "New Value"。
+
+3. **使用 Set Suite Variable 或 Set Global Variable 关键字：**
+
+   `Set Suite Variable` 用于设置测试套件范围的变量，而 `Set Global Variable` 则用于设置全局范围的变量。
+
+   ```robotframework
+   *** Test Cases ***
+   Example Test
+       Set Suite Variable    ${suite_variable}    Suite Value
+       Set Global Variable    ${global_variable}    Global Value
+   ```
+
+4. **使用 Set Test Variable 关键字：**
+
+   `Set Test Variable` 关键字用于设置当前测试用例范围的变量。
+
+   ```robotframework
+   *** Test Cases ***
+   Example Test
+       Set Test Variable    ${test_variable}    Test Value
+   ```
+
+5. **在关键字中创建和设置变量：**
+
+   在自定义关键字中，你可以使用 `Set Variable` 关键字来设置变量的内容值。
+
+   ```robotframework
+   *** Keywords ***
+   Set Custom Variable
+       [Arguments]    ${value}
+       Set Variable    ${custom_variable}    ${value}
+   ```
+
+   然后在测试用例中调用这个自定义关键字来设置变量的值。
+
+无论使用哪种方法，变量的值都可以是任何有效的字符串、数字或其他数据类型，具体取决于你的需求。
