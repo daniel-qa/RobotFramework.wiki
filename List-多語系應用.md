@@ -33,9 +33,9 @@ Test WebSite String
 	Log    qrcode Text: ${qrcode}
 ```
 
-在 Robot Framework 中使用 List 来实现多语言支持的示例，然后根据用户的语言偏好选择相应的 List 来显示文本内容。
 
-以下是一个包含更長字串的示例：
+
+* 以下是一个包含更長字串的示例：
 
 ```
 *** Settings ***
