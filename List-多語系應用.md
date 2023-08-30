@@ -2,6 +2,34 @@
 
 * [multilang_list.robot](https://github.com/daniel-qa/RobotFramework/blob/main/List/multilang_list.robot)
 
+```
+*** Settings ***
+Library    Collections
+
+*** Variables ***
+@{english_texts}    This is an English text.    Click here to continue.    Logout
+@{french_texts}     Ceci est un texte en français.    Cliquez ici pour continuer.    Déconnexion
+
+*** Keywords ***
+Set Website
+    [Arguments]    ${site}
+    Run Keyword If    '${site}' == 'rc'		Set Suite Variable    ${qrcode}    123
+    Run Keyword If    '${site}' == 'org'	Set Suite Variable    ${qrcode}    456
+	
+Get Text
+    [Arguments]    ${index}
+    ${text}    Get From List    ${texts}    ${index}
+    [Return]    ${text}
+	
+	
+*** Test Cases ***
+Test WebSite String
+	Set Website    rc
+    Log    qrcode Text: ${qrcode}
+
+	Set Website    org
+	Log    qrcode Text: ${qrcode}
+```
 
 在 Robot Framework 中使用 List 来实现多语言支持的示例，然后根据用户的语言偏好选择相应的 List 来显示文本内容。
 
