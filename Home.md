@@ -52,3 +52,4 @@ Open Google and Search
 
 * [Template](https://github.com/daniel-qa/RobotFramework/wiki/Template)
 
+* [List 多語系應用]()
