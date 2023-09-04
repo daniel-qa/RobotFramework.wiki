@@ -17,7 +17,7 @@ Example Test
 ```
 
 
-Robot Framework 允许你**为关键字参数设置默认值**，如果**不提供，将会使用默认值**。
+RF 可以**為参数设置默认值**，**不提供參睥，将会使用默认值**。
 ```
 *** Keywords ***
 Multiply Numbers
