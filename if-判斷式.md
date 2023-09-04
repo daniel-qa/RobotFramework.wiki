@@ -11,7 +11,7 @@ https://www.cnblogs.com/vincy0428/p/15337619.html
 ${num}    5
 
 *** Test Cases ***
-Test_001
+Test
     log to console    num=${num}
     run keyword if    ${num}>3    log to console    first success
     ...    ELSE    log to console    first fail
