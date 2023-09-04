@@ -19,21 +19,9 @@ Test_001
     run keyword if    ${num}<0    log to console    third success
     ...    ELSE IF    ${num}==5    log to console    It's five
     ...    ELSE    log to console    third fail
-
 ```
 
-
-
-
-
-#Set Variable Conditionally
-#    ${website}    Set Variable    rc
-#    ${result}    Run Keyword If    '${website}' == 'rc'    Set Variable    123
-#    Log    Result: ${result}
-
-
-
-
+* Ex
 ```
 *** Settings ***
 Library           SeleniumLibrary
