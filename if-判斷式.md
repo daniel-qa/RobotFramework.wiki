@@ -35,29 +35,27 @@ Test_001                                                              num=5
 Test_001                                                              | PASS |
 ```
 
-### 檢查元件是否存在，存在則執行 Keyword
+### 2. 字符串对比
 
-* Ex
+在自动化中，经常会比较获取到的页面的值和预期值是否相同。
+
+若变量为字符串，则变量和被比较值都要加单引号‘’或双引号“”。
 
 ```
 *** Variables ***
-${num}    5
-
+${str2}    abc
 *** Test Cases ***
 Test_001
-    log to console    num=${num}
-    run keyword if    ${num}>3    log to console    first success
-    ...    ELSE    log to console    first fail
+    log to console    str=${str2}
 
-    run keyword if    ${num}>${3}    log to console    second success
-    ...    ELSE    log to console    second fail
-
-    run keyword if    ${num}<0    log to console    third success
-    ...    ELSE IF    ${num}==5    log to console    It's five
-    ...    ELSE    log to console    third fail
+    run keyword if    '${str2}'=='abc'   log to console    success
+    ...    ELSE    log to console    fail
 ```
+执行结果：
 
-* Ex
+
+### 檢查元件是否存在，存在則執行 Keyword
+
 ```
 *** Settings ***
 Library           SeleniumLibrary
