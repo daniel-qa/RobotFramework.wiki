@@ -1,4 +1,30 @@
+https://docs.robotframework.org/docs/variables
+
+# Variables
+
+## 什麼時候使用$和@和&和% 
+
+變量名稱包括
+
+變量類型標識符（例如$, @, &, %）
+
+大括號{}
+
+變量名稱（例如my_var, my_list, my_dict, my_var2）
+
+變量類型標識符用於定義變量的類型。
+
+```
+$ 用於標量變量。
+@ 用於列表變量。
+& 用於字典變量。
+% 用於環境變量。
+```
+
 ## 設定 Variables
+
+```
+https://docs.robotframework.org/docs/variables
 
 在 Robot Framework 常见设置变量内容值的方法：
 
