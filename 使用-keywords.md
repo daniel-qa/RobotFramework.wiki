@@ -18,6 +18,18 @@ Example Test
 
 
 RF 可以**為参数设置默认值**，**不提供參數，将会使用默认值**。
+
+```
+*** Test Cases ***
+學生答題
+	學生答題    HELLO
+
+*** Keywords ***
+學生答題
+	[Arguments]    ${option}=A
+	log to console    ${option}
+```
+
 ```
 *** Keywords ***
 Multiply Numbers
