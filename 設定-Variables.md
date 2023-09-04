@@ -23,8 +23,9 @@ $ 用於標量變量。
 
 ## 設定 Variables
 
-在 Test Cases 表中定義變數，宣告變數之後，一定要接 set variable 或 set variable if 關鍵字，然後再接需要設定的值
-變數間，可以互相賦值
+* 在 Test Cases 表中定義變數，宣告變數之後，一定要接 set variable 或 set variable if 關鍵字，然後再接需要設定的值
+
+* 變數間，可以互相賦值
 
 ```
 https://docs.robotframework.org/docs/variables
