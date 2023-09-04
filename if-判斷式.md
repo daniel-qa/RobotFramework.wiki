@@ -51,8 +51,14 @@ Test_001
     run keyword if    '${str2}'=='abc'   log to console    success
     ...    ELSE    log to console    fail
 ```
-执行结果：
 
+* 执行结果：
+
+```
+Test_001                                                              str=abc
+.success
+Test_001                                                              | PASS |
+```
 
 ### 檢查元件是否存在，存在則執行 Keyword
 
