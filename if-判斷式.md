@@ -23,7 +23,7 @@ Test_001
     ...    ELSE IF    ${num}==5    log to console    It's five
     ...    ELSE    log to console    third fail
 ```
-对比数字，直接写数字值（3）或变量形式（${3}）均可。
+对比数字，直接写数字值**（3）**或变量形式**（${3}）**均可。
 
 
 ### 檢查元件是否存在，存在則執行 Keyword
