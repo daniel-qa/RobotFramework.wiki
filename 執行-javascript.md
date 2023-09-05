@@ -8,3 +8,18 @@ Execute JavaScript    document.querySelector('.ivu-upload-input').value = 'D:\da
     ${ele}    Get WebElement    css=.list-view .exercise-item .ivu-icon-md-create
     Execute Javascript    arguments[0].click();     ARGUMENTS    ${ele} 
 ```
+
+### 模組化 keyword
+
+```
+Execute MyJS    XPATH=//input[@value='A']
+```
+
+```
+Execute MyJS
+	[Arguments]    ${myelm}	
+	${ele}    Get WebElement    ${myelm}
+        Execute Javascript    arguments[0].click();     ARGUMENTS    ${ele} 
+```
+
+
