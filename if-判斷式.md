@@ -1,5 +1,11 @@
 https://www.cnblogs.com/vincy0428/p/15337619.html
 
+### if else 範例
+```
+  ${variable}    Set Variable  None
+  Run Keyword If  "${variable}"=="None"    Keyword1    ELSE    Keyword2
+```
+
 # robotframework 中的if语句---- run keyword if 
 
 ## 二. 使用示例
