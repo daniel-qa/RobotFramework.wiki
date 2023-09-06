@@ -72,6 +72,8 @@ Test_001                                                              | PASS |
 
 ### 檢查元件是否存在，存在則執行 Keyword
 
+* **Run Keyword And Return Status**
+
 ```
 *** Settings ***
 Library           SeleniumLibrary
