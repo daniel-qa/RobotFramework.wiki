@@ -20,7 +20,7 @@ ${element_present}    Run Keyword And Return Status    Page Should Not Contain E
 	
 WHILE  ${element_present} == ${True}
 	
-	Log    依題型判斷作答
+        Log    依題型判斷作答
 	依題型判斷作答
 	
 	Log    下一題
