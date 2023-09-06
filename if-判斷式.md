@@ -12,7 +12,7 @@ ${True}  ${False}
 ```
 * 設定 True, False
 ```
-${element_present}=    Set Variable    False
+${element_present} =  Set Variable    False
 Log    Value of my_variable is: ${element_present}
 ```
 
