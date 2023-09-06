@@ -7,7 +7,8 @@ https://www.cnblogs.com/vincy0428/p/15337619.html
 ```
 * True, False 的表達示
 ```
-${True}  ${False }
+${True}  ${False}
+'True'   'False'
 ```
 
 # robotframework 中的if语句---- run keyword if 
