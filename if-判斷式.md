@@ -10,6 +10,11 @@ https://www.cnblogs.com/vincy0428/p/15337619.html
 ${True}  ${False}
 'True'   'False'
 ```
+* 設定 True, False
+```
+${element_present}=    Set Variable    False
+Log    Value of my_variable is: ${element_present}
+```
 
 # robotframework 中的if语句---- run keyword if 
 
