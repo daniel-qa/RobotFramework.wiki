@@ -5,9 +5,9 @@ https://www.cnblogs.com/vincy0428/p/15337619.html
   ${variable}    Set Variable  None
   Run Keyword If  "${variable}"=="None"    Keyword1    ELSE    Keyword2
 ```
-* True, Flase 的表達示
+* True, False 的表達示
 ```
-${True}  ${Frue}
+${True}  ${False }
 ```
 
 # robotframework 中的if语句---- run keyword if 
