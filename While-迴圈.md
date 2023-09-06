@@ -11,7 +11,7 @@ END
 
 * 判斷元件是否存在範例
 
-````
+```
 ${element_present}=    Set Variable    False
 Log    Value of my_variable is: ${element_present}
 
@@ -34,5 +34,4 @@ END
 
 Log    交卷
 交卷
-
 ```
