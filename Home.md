@@ -27,6 +27,8 @@ Open Google and Search
 ```
 > 通常，表格的每一列的值之間應使用至少兩個空格來區分。
 
+* [RobotFramework 之 Setup和Teardown](https://blog.csdn.net/qq_44614026/article/details/115314438)
+
 * [登入狀態共用](https://github.com/daniel-qa/RobotFramework/wiki/%E7%99%BB%E5%85%A5%E7%8B%80%E6%85%8B%E5%85%B1%E7%94%A8)
 
 * [CSS Selector](https://github.com/daniel-qa/RobotFramework/wiki/CSS-Selector)
