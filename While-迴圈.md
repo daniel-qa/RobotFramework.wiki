@@ -56,7 +56,8 @@ Example Test Case
 		END
 		
 	EXCEPT    WHILE loop was aborted    type=start
-		Log    The loop did not finish within the limit.    	
+		Log    The loop did not finish within the limit.
+	END
 ```
 
 
