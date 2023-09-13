@@ -41,6 +41,28 @@ Log    交卷
 
 While 循環的默認限制為 10000 次迭代，以避免意外的[無限循環](https://en.wikipedia.org/wiki/Infinite_loop)。上面的示例在達到默認限制 (10000) 時引發異常。
 
+> limit 跳出時，不引發錯誤
+```
+*** Variables ***
+${index}    0
+
+*** Test Cases ***
+Example Test Case
+ 	
+	TRY
+		WHILE    ${True}    limit=3
+			Log    Test ${index}  
+			Set Variable    ${index}=${index}+1 
+		END
+		
+	EXCEPT    WHILE loop was aborted    type=start
+        Log    The loop did not finish within the limit.
+    END		
+```
+
+
+
+
 ```
 *** Tasks ***
 WHILE: A simple while loop using the default loop limit
