@@ -36,3 +36,15 @@ END
 Log    交卷
 交卷
 ```
+
+* While 的 limit
+
+While 循環的默認限制為 10000 次迭代，以避免意外的[無限循環](https://en.wikipedia.org/wiki/Infinite_loop)。上面的示例在達到默認限制 (10000) 時引發異常。
+
+```
+*** Tasks ***
+WHILE: A simple while loop using the default loop limit
+    WHILE    True    limit=10000
+        Log    Executed until the default loop limit (10000) is hit.
+    END
+```
