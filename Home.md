@@ -63,3 +63,5 @@ Open Google and Search
 * [模擬滑鼠操作](https://github.com/daniel-qa/RobotFramework/wiki/%E6%A8%A1%E6%93%AC%E6%BB%91%E9%BC%A0%E6%93%8D%E4%BD%9C)
 
 * [While 迴圈](https://github.com/daniel-qa/RobotFramework/wiki/While-%E8%BF%B4%E5%9C%88)
+
+* [Try Catch][]
