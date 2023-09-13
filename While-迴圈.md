@@ -48,3 +48,31 @@ WHILE: A simple while loop using the default loop limit
         Log    Executed until the default loop limit (10000) is hit.
     END
 ```
+
+* 跳過 while 循環迭代CONTINUE
+
+CONTINUE可用於跳過循環迭代。循環將繼續進行下一次迭代：
+
+```
+*** Tasks ***
+WHILE: Skip a loop iteration with CONTINUE
+    ${x}=    Set Variable    ${0}
+    WHILE    ${x} < 3
+        ${x}=    Evaluate    ${x} + 1
+        IF    ${x} == 2    CONTINUE    # Skip this iteration.
+        Log    x = ${x}    # x = 1, x = 3
+    END
+```
+
+* 退出 while 循環BREAK
+
+BREAK可以用來跳出循環。它將有效地結束循環：
+
+```
+*** Tasks ***
+WHILE: Exit loop with BREAK
+    WHILE    True
+        BREAK
+        Log    This will not be logged.
+    END
+```	
