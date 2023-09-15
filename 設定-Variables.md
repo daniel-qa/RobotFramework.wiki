@@ -24,10 +24,10 @@ My Test
 	Log To Console    result: ${result} sum_result: ${sum_result}  
 	
 Example Test Case
-    ${age} =  Set Variable    30
+	${age} =  Set Variable    30
 
-    # 使用Log关键字将字符串和数字变量一起打印
-    Log To Console    Age: ${age}
+	# 使用Log关键字将字符串和数字变量一起打印
+	Log To Console    Age: ${age}
 ```
 
 > Log  對於空格很要求，4個或2個空格，都有各自代表的格式含意，要注意
