@@ -20,7 +20,7 @@ My Test
 	
 	Log    變數相加
 	${result} =  Evaluate  ${index} + 1
-    Log To Console    result: ${result} 
+	Log To Console    result: ${result} 
 
 	Log To Console    result: ${result} sum_result: ${sum_result}  
 	
