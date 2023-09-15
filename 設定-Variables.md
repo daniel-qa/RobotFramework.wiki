@@ -8,7 +8,6 @@ ${index}  1
 
 *** Test Case ***
 My Test
-#	Log To Console    ${index}
 	
 	Log    初始化變數
 	${sum_result} =  Set Variable    1
