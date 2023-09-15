@@ -1,5 +1,37 @@
 https://docs.robotframework.org/docs/variables
 
+* Sample
+```
+*** Variables ***
+${global_var}  This is a global variable
+${index}  1
+
+*** Test Case ***
+My Test
+#	Log To Console    ${index}
+	
+	Log    初始化變數
+	${sum_result} =  Set Variable    1
+	Log To Console    sum_result: ${sum_result}
+	
+	Log   設定內容值
+	${sum_result} =  Set Variable   3	
+	Log To Console   sum_result: ${sum_result}    
+	
+	Log    變數相加
+	${result} =  Evaluate  ${index} + 1
+    Log To Console    result: ${result} 
+
+	Log To Console    result: ${result} sum_result: ${sum_result}  
+	
+Example Test Case
+    ${age} =  Set Variable    30
+
+    # 使用Log关键字将字符串和数字变量一起打印
+    Log To Console    Age: ${age}
+```
+
+
 # Variables
 
 ## 什麼時候使用$和@和&和% 
