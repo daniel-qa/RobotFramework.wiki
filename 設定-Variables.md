@@ -30,6 +30,7 @@ Example Test Case
     Log To Console    Age: ${age}
 ```
 
+> Log  對於空格很要求，4個或2個空格，都有各自代表的格式含意，要注意
 
 # Variables
 
