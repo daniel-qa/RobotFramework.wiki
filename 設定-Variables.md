@@ -7,7 +7,7 @@ ${global_var}  This is a global variable
 ${index}  1
 
 *** Test Case ***
-My Test
+Variable Demo
 	
 	Log    初始化變數
 	${sum_result} =  Set Variable    1
