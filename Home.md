@@ -5,7 +5,7 @@
 
 * [Headless 設定](https://github.com/daniel-qa/RobotFramework/wiki/Headless-%E8%A8%AD%E5%AE%9A)
 
-* classic sample
+* **Classic sample**
 ```
 *** Settings ***
 Library    SeleniumLibrary
