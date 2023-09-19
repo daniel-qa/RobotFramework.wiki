@@ -19,7 +19,7 @@ https://www.youtube.com/watch?v=0F0WvuLuVuM&list=PLfXJKwwF049DIZxvwYuBgahHcDDGPp
 ```
 
 ```
->robocorp Create
+>Robocorp Create Robot
 ```
 
 * 2. 
