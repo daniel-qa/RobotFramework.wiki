@@ -1,7 +1,7 @@
 https://robocorp.com/docs/developer-tools/visual-studio-code
 
 
-* 1. **Install Robocorp Code** 
+* 1. **Install Robocorp Code Extension** 
 
   https://marketplace.visualstudio.com/items?itemName=robocorp.robocorp-code
 
