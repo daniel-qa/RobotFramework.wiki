@@ -5,6 +5,10 @@ https://robocorp.com/docs/developer-tools/visual-studio-code
 
   https://marketplace.visualstudio.com/items?itemName=robocorp.robocorp-code
 
+  會一併安裝 **Robot Framework Language Server extension**
+
+Install this extension together with the [Robot Framework Language Server extension](https://marketplace.visualstudio.com/items?itemName=robocorp.robotframework-lsp).
+
 * 2. 
 
 ***
