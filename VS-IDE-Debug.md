@@ -13,6 +13,11 @@ https://robocorp.com/docs/developer-tools/visual-studio-code
 
 https://www.youtube.com/watch?v=0F0WvuLuVuM&list=PLfXJKwwF049DIZxvwYuBgahHcDDGPpfN6&index=2&ab_channel=Robocorp
 
+在 vscode 最上方的命令列，輸入下列字串，會產生提示字串
+```
+>robocorp
+```
+
 * 2. 
 
 ***
