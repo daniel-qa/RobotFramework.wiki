@@ -1,6 +1,12 @@
 https://robocorp.com/docs/developer-tools/visual-studio-code
 
 
+* 1. Install Robocorp Code 
+
+  https://marketplace.visualstudio.com/items?itemName=robocorp.robocorp-code
+
+* 2. 
+
 ***
 
 ### VS IDE Debug
