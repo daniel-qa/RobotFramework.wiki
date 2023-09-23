@@ -43,7 +43,7 @@ Open Google and Search
 
 * [if 判斷式](https://github.com/daniel-qa/RobotFramework/wiki/if-%E5%88%A4%E6%96%B7%E5%BC%8F)
 
-* [Wait until](https://github.com/daniel-qa/RobotFramework/wiki/Wait-until)
+* [Wait For Condition](https://github.com/daniel-qa/RobotFramework/wiki/Wait-For-Condition)
 
 * [檔案上傳](https://github.com/daniel-qa/RobotFramework/wiki/%E6%AA%94%E6%A1%88%E4%B8%8A%E5%82%B3)
 
