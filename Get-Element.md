@@ -24,6 +24,6 @@ Get Multiple Web Elements
 
 * 取得長度
 ```
-    ${element_count} =    Length of List    ${element_list}
-    Log    The number of web elements found is ${element_count}
+  ${count} =	Get Element Count	name:div_name
+  Should Be True	${count} > 2	
 ```
