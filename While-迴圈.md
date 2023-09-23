@@ -1,6 +1,17 @@
 https://robocorp.com/docs/languages-and-frameworks/robot-framework/while-loops
 
-# While 迴圈
+## For 迴圈
+
+```
+Only upper limit
+    [Documentation]    Loops over values from 0 to 9
+    FOR    ${index}    IN RANGE    10
+        Log    ${index}
+    END
+```
+
+
+## While 迴圈
 
 * 簡單範例
 ```
