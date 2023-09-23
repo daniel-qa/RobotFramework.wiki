@@ -27,3 +27,8 @@ Get Multiple Web Elements
   ${count} =	Get Element Count	name:div_name
   Should Be True	${count} > 2	
 ```
+
+* List 指定特定元素
+```
+Input Text  ${elements}[1]  ${PIN}
+```
