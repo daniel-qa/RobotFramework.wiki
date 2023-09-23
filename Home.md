@@ -67,4 +67,4 @@ Open Google and Search
 
 * [Try EXCEPT](https://github.com/daniel-qa/RobotFramework/wiki/Try-EXCEPT)
 
-* [Get Element]()
+* [Get Element](https://github.com/daniel-qa/RobotFramework/wiki/Get-Element)
