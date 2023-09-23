@@ -22,7 +22,7 @@ Get Multiple Web Elements
 
 ```
 
-* 取得長度
+* 取得元素個數
 ```
   ${count} =	Get Element Count	name:div_name
   Should Be True	${count} > 2	
