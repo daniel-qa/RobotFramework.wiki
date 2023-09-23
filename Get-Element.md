@@ -21,3 +21,9 @@ Get Multiple Web Elements
     Close Browser
 
 ```
+
+* 取得長度
+```
+    ${element_count} =    Length of List    ${element_list}
+    Log    The number of web elements found is ${element_count}
+```
