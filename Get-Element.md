@@ -12,9 +12,9 @@ Library    SeleniumLibrary
 Get Multiple Web Elements
     Open Browser    https://www.example.com    chrome
 
-    ${element_list} =    Get WebElements    //a[@class='your-class-name']    # Selector to locate elements
+    ${elements} =    Get WebElements    //a[@class='your-class-name']    # Selector to locate elements
 
-    FOR    ${element}    IN    @{element_list}
+    FOR    ${element}    IN    @{elements}
         Log    ${element.text}    # Print the text of each element
     END
 
