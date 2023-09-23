@@ -1,5 +1,10 @@
 https://ithelp.ithome.com.tw/articles/10296531?sc=iThelpR
 
+
+* **Wait Until Element Is Clickable**
+```
+    ${element} =  Wait Until Element Is Clickable  //button[@id='myButton']    
+```
 * **Wait Until Element Is Visible**  
 
 ```
