@@ -1,11 +1,13 @@
 ### [Switch Window](https://robotframework.org/SeleniumLibrary/SeleniumLibrary.html#Switch%20Window)
 
-* Arguments
+* **Arguments**
 ```
 locator = MAIN <list> <str>
 timeout = None <str> <None>
 browser = CURRENT <str>
 ```
+
+預設情況下，locator與**視窗句柄、名稱、標題和 URL **進行比對。匹配按該順序完成，並**選擇第一個匹配視窗**。
 
 ```
 *** Settings ***
