@@ -69,4 +69,4 @@ Open Google and Search
 
 * [Get Element](https://github.com/daniel-qa/RobotFramework/wiki/Get-Element)
 
-* [Switch Window]()
+* [Switch Window](https://github.com/daniel-qa/RobotFramework/wiki/Switch-Window)
