@@ -27,3 +27,12 @@ Switch Windows Example
     ${titles} =    Get Window Titles
     Log    Window Titles: ${titles}
 ```
+
+* 取得目前 Window Index
+```
+  ${identifiers} =    Get Window Identifiers
+    Log    Window Identifiers: ${identifiers}
+    
+    ${current_window_index} =    Evaluate    ${identifiers}.index(Get Window Handle)
+    Log    Current Window Index: ${current_window_index}
+```
