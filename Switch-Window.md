@@ -1,4 +1,4 @@
-### Switch Window
+### [Switch Window](https://robotframework.org/SeleniumLibrary/SeleniumLibrary.html#Switch%20Window)
 
 ```
 *** Settings ***
