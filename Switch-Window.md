@@ -1,5 +1,12 @@
 ### [Switch Window](https://robotframework.org/SeleniumLibrary/SeleniumLibrary.html#Switch%20Window)
 
+* Arguments
+```
+locator = MAIN <list> <str>
+timeout = None <str> <None>
+browser = CURRENT <str>
+```
+
 ```
 *** Settings ***
 Library           SeleniumLibrary
