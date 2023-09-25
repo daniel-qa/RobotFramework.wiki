@@ -22,3 +22,8 @@ Switch Windows Example
     # 最後關閉瀏覽器
     Close Browser
 ```
+* 取得 Window Title
+```
+    ${titles} =    Get Window Titles
+    Log    Window Titles: ${titles}
+```
