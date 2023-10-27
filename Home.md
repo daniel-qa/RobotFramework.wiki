@@ -49,7 +49,7 @@ Open Google and Search
 
 * [執行 javascript](https://github.com/daniel-qa/RobotFramework/wiki/%E5%9F%B7%E8%A1%8C-javascript)
 
-> - [共用函式]() 
+> - [共用函式](https://github.com/daniel-qa/RobotFramework/blob/main/%E5%85%B1%E7%94%A8%E5%87%BD%E5%BC%8F/%E5%85%B1%E7%94%A8%E5%87%BD%E5%BC%8F.robot) 
 
 * [使用 keywords](https://github.com/daniel-qa/RobotFramework/wiki/%E4%BD%BF%E7%94%A8-keywords)
 
