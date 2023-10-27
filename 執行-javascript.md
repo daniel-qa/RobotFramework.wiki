@@ -13,7 +13,7 @@ Execute JavaScript    document.querySelector('.ivu-upload-input').value = 'D:\da
 
 ```
 *** Test Cases ***
-Execute MyJS    XPATH=//input[@value='A']
+Execute MyJS_Click    XPATH=//input[@value='A']
 ```
 
 ```
