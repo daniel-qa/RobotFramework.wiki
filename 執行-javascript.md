@@ -12,10 +12,10 @@ Execute JavaScript    document.querySelector('.ivu-upload-input').value = 'D:\da
 ### 模組化 keyword
 
 ```
+*** Test Cases ***
 Execute MyJS    XPATH=//input[@value='A']
-```
 
-```
+*** Keywords ***
 MyJS_Click
 	[Arguments]    ${myelm}	
 	${ele}    Get WebElement    ${myelm}
