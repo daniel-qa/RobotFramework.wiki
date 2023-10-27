@@ -38,6 +38,14 @@ Example Test Case
     Example Keyword    Value 2    Custom Value
 ```
 
+* 預設變數參數
+
+``` 
+[Arguments]    ${id}=${USERNAME}    ${pwd}=${PASSWORD}    #  (O) 可以使用
+[Arguments]    ${id}    ${pwd}=${PASSWORD}        #  (O) 可以使用 
+[Arguments]    ${id}=${USERNAME}    ${pwd}    #  (X)這種會出錯
+```
+
 
 RF 可以**為参数设置默认值**，**不提供參數，将会使用默认值**。
 
