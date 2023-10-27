@@ -49,6 +49,8 @@ Open Google and Search
 
 * [執行 javascript](https://github.com/daniel-qa/RobotFramework/wiki/%E5%9F%B7%E8%A1%8C-javascript)
 
+> - [共用函式]() 
+
 * [使用 keywords](https://github.com/daniel-qa/RobotFramework/wiki/%E4%BD%BF%E7%94%A8-keywords)
 
 * [使用 Resource](https://github.com/daniel-qa/RobotFramework/wiki/%E4%BD%BF%E7%94%A8-Resource)
