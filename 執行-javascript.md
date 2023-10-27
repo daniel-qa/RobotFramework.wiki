@@ -16,7 +16,7 @@ Execute MyJS    XPATH=//input[@value='A']
 ```
 
 ```
-Execute MyJS_Click
+MyJS_Click
 	[Arguments]    ${myelm}	
 	${ele}    Get WebElement    ${myelm}
         Execute Javascript    arguments[0].click();     ARGUMENTS    ${ele} 
