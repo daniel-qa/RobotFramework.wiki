@@ -16,6 +16,28 @@ Example Test
     [Arguments]    ${url}=${LOGIN_URL}
 ```
 
+### keyword 使用參數使用變數作預設值
+
+```
+*** Settings ***
+Library    BuiltIn
+
+*** Variables ***
+${default_value}    Default Value
+
+*** Keywords ***
+Example Keyword
+    [Arguments]    ${param1}    ${param2}=${default_value}
+    Log    param1: ${param1}
+    Log    param2: ${param2}
+
+*** Test Cases ***
+Example Test Case
+    [Documentation]    This is an example test case
+    Example Keyword    Value 1
+    Example Keyword    Value 2    Custom Value
+```
+
 
 RF 可以**為参数设置默认值**，**不提供參數，将会使用默认值**。
 
