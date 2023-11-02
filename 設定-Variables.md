@@ -2,6 +2,9 @@ https://docs.robotframework.org/docs/variables
 
 * 變數只在 Test Case 中存在
 ```
+${my_local_var}    Set Variable    Hello World
+
+Log    在 keyword 中設定
 Set Test Variable    ${my_test_var}    I'm a test case variable   
 ```
 * 變數只在 keywords 中存在
