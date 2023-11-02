@@ -4,6 +4,11 @@ https://docs.robotframework.org/docs/variables
 ```
 Set Test Variable    ${my_test_var}    I'm a test case variable   
 ```
+* 變數只在 keywords 中存在
+```
+  ${my_keyword_var}    Set Variable    Hello Keyword
+```
+
 
 ## Set Variables in Test Cases and Keywords
 
