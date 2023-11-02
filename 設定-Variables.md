@@ -1,5 +1,10 @@
 https://docs.robotframework.org/docs/variables
 
+* 變數只在 Test Case 中存在
+```
+Set Test Variable    ${my_test_var}    I'm a test case variable   
+```
+
 ## Set Variables in Test Cases and Keywords
 
 除了 *** Variables *** section 部分外，還可以在test cases和[keywords](https://docs.robotframework.org/docs/variables#set-variables-in-test-cases-and-keywords)中動態設定變數。變數由關鍵字的回傳值設定。有一些關鍵字明確設定變數值，例如
