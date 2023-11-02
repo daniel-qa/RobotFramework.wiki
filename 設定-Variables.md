@@ -12,6 +12,7 @@ https://docs.robotframework.org/docs/variables
 
 [Set Global Variable](https://robotframework.org/robotframework/latest/libraries/BuiltIn.html#Set%20Global%20Variable)
 
+*** 
 
 [設定變數](https://robotframework.org/robotframework/latest/libraries/BuiltIn.html#Set%20Variable)
 
