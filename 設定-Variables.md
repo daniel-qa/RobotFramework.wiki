@@ -1,5 +1,35 @@
 https://docs.robotframework.org/docs/variables
 
+## Set Variables in Test Cases and Keywords
+
+除了 *** Variables *** section 部分外，還可以在test cases和[keywords](https://docs.robotframework.org/docs/variables#set-variables-in-test-cases-and-keywords)中動態設定變數。變數由關鍵字的回傳值設定。有一些關鍵字明確設定變數值，例如
+
+[Set Variable](https://robotframework.org/robotframework/latest/libraries/BuiltIn.html#Set%20Variable)
+
+[Set Test Variable](https://robotframework.org/robotframework/latest/libraries/BuiltIn.html#Set%20Test%20Variable)
+
+[Set Suite Variable](https://robotframework.org/robotframework/latest/libraries/BuiltIn.html#Set%20Suite%20Variable)
+
+[Set Global Variable](https://robotframework.org/robotframework/latest/libraries/BuiltIn.html#Set%20Global%20Variable)
+
+
+[設定變數](https://robotframework.org/robotframework/latest/libraries/BuiltIn.html#Set%20Variable)
+
+[設定測試變數](https://robotframework.org/robotframework/latest/libraries/BuiltIn.html#Set%20Test%20Variable)
+
+[設定套件變數](https://robotframework.org/robotframework/latest/libraries/BuiltIn.html#Set%20Suite%20Variable)
+
+[設定全域變數](https://robotframework.org/robotframework/latest/libraries/BuiltIn.html#Set%20Global%20Variable)
+
+它們可用於設定變數的值或更改變數的範圍。
+
+例子：
+
+
+
+
+***
+
 * Sample
 ```
 *** Variables ***
