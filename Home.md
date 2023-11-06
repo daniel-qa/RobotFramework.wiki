@@ -16,8 +16,9 @@ Suite Teardown    關閉Browser
 *** Test Cases ***
 Open Google and Search
     Open Browser    https://www.google.com    chrome
-    #Go To           ${URL}
-    #Reload Page                      # 刷新页面
+    # Go To           ${URL}
+    # Reload Page                      # 刷新页面 
+    # Execute JavaScript    location.reload()
     Input Text    name=q    自動化測試
     Press Keys    name=q    \n   # \n 對應Enter鍵
     Sleep    3s
