@@ -9,6 +9,12 @@ Execute JavaScript    document.querySelector('.ivu-upload-input').value = 'D:\da
     Execute Javascript    arguments[0].click();     ARGUMENTS    ${ele} 
 ```
 
+### 重新載入頁面
+
+```
+Execute JavaScript    location.reload()
+```
+
 ### 模組化 keyword
 
 ```
