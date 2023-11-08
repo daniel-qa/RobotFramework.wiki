@@ -16,7 +16,7 @@ Example Test
     [Arguments]    ${url}=${LOGIN_URL}
 ```
 
-### keyword 使用參數使用變數作預設值
+### keyword 的參數使用變數作預設值
 
 ```
 *** Settings ***
