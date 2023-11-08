@@ -1,3 +1,5 @@
+> p.s  Resource 檔案，如果在被呼叫的 keyword 檔案中，又再引入一次，會有名稱衝突的問題( Multiple keywords with name)
+
 ### 资源文件
 
 资源文件应该只包含**关键字和变量**，而不应该包含测试用例或任务。
