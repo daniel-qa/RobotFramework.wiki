@@ -1,6 +1,6 @@
 # Setup 和 Teardown
 
-* 使用 **Suite Setup** 來指定整個test suite只執行一次的設定
+* 使用 **Suite Setup** 來指定整個 **test suite 只執行一次的設定**
 
  這是一個在suite開始執行之前執行的關鍵字。你只需要在suite的開頭加上這樣的設定：
  
