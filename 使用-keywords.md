@@ -1,4 +1,20 @@
-##
+## 想在某個關鍵字中提前跳出，而不引發錯誤，可以使用 **Return** 或 **Return From Keyword** 來實現
+
+```
+*** Keywords ***
+Your Keyword
+    # 如果滿足某個條件，就提前返回
+    Run Keyword If  ${condition} == "True"  Return  ${value_to_return}
+
+    # 這裡是其他的關鍵字步驟
+    Log  Continuing with the keyword
+
+    # 如果不滿足條件，繼續執行其他步驟
+    Log  More steps...
+
+    # 最後返回
+    [Return]  ${final_value}
+```
 
 
 
