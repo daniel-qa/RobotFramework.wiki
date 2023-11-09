@@ -3,6 +3,9 @@
 ```
 *** Keywords ***
 Your Keyword
+    # 如果滿足某個條件，就提前返回，不返回任何值
+    Run Keyword If  ${condition} == "True"  Return
+
     # 如果滿足某個條件，就提前返回
     Run Keyword If  ${condition} == "True"  Return  ${value_to_return}
 
