@@ -8,8 +8,8 @@
 *** Keywords ***
 判斷登入狀態
 Log    判斷登入狀態
-	${element_present}    Run Keyword And Return Status    Page Should Not Contain Element    css=.ivu-icon-md-power
-	run keyword if    ${element_present}    登入        ${id}    ${pwd}
+    ${element_present}    Run Keyword And Return Status    Page Should Not Contain Element    css=.ivu-icon-md-power
+    run keyword if    ${element_present}    登入        ${id}    ${pwd}
 
 登入
     Log    執行登入的操作
