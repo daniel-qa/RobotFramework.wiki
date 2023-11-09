@@ -2,7 +2,7 @@ https://ithelp.ithome.com.tw/articles/10296531?sc=iThelpR
 
 * **Wait Until Element Is Visible** 
 
-   會等待直到指定的元素可見或達到可見狀態，但等待的時間不是事先固定的，而是由你設定的 timeout 決定。
+   會等待直到指定的元素可見或達到可見狀態，**等待的時間不是事先固定的，而是由你設定的 timeout 決定**。
 
    **當元素可見時或達到可見狀態時，或者超過指定的時間（timeout）後，它將繼續執行下一個步驟**。
 
