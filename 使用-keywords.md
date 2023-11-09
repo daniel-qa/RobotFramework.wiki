@@ -1,8 +1,29 @@
+## [用户关键字返回值](https://robotframework-userguide-cn.readthedocs.io/zh-cn/latest/CreatingTestData/CreatingUserKeywords.html#id39)
+```
+*** Test Cases ***
+One Return Value
+    ${ret} =    Return One Value    argument
+    Some Keyword    ${ret}
+
+Multiple Values
+    ${a}    ${b}    ${c} =    Return Three Values
+    @{list} =    Return Three Values
+    ${scalar}    @{rest} =    Return Three Values
+
+*** Keywords ***
+Return One Value
+    [Arguments]    ${arg}
+    Do Something    ${arg}
+    ${value} =    Get Some Value
+    [Return]    ${value}
+
+Return Three Values
+    [Return]    foo    bar    zap
+```
+
 ## 使用 keywords，Arguments
 
 * EX
-
-
 ```
 *** Variables ***
 ${LOGIN_URL}      https://www.google.com
