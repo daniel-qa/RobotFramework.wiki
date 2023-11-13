@@ -12,3 +12,7 @@ Click Button    xpath=//button[text()='Login']
 ### CSS Select 語法
 
 * [CSS Select 語法](https://github.com/daniel-qa/Web_UI_Test/wiki/CSS-Selector)
+
+```
+first-child   ，後面不要加()，會報錯
+```
