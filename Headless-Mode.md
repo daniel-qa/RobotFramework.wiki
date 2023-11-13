@@ -10,7 +10,7 @@
 非無界面模式： 在這種模式下，瀏覽器將以可見的方式運行，您可以觀察到瀏覽器窗口的動作。
 無界面模式： 在這種模式下，瀏覽器在後台運行，並且不顯示實際的瀏覽器視窗。這通常用於自動化測試，以提高效率和避免在測試過程中打斷用戶界面。
 
-3. 使用Headless的情境：
+**3. 使用Headless的情境：**
 
 自動化測試： 當您希望執行測試時不顯示任何圖形界面，特別是在伺服器上執行時。
 CI/CD流水線： 在持續整合/持續部署（CI/CD）流水線中，通常需要在無界面模式下運行測試，以確保測試可以在非交互式的環境中執行。
@@ -28,6 +28,4 @@ Run Test in Headless Mode
     Open Browser    https://example.com    headlesschrome
     Title Should Be    Example Domain
     Close Browser
-
-
 ```
