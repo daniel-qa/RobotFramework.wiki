@@ -80,3 +80,5 @@ Open Google and Search
 * [Switch Window](https://github.com/daniel-qa/RobotFramework/wiki/Switch-Window)
 
 * [Check Current Browser]()
+
+* [Handle Alert]()
