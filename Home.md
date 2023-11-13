@@ -82,3 +82,5 @@ Open Google and Search
 * [Check Current Browser](https://github.com/daniel-qa/RobotFramework/wiki/Check-Current-Browser)
 
 * [Handle Alert](https://github.com/daniel-qa/RobotFramework/wiki/Handle-Alert)
+
+* [Headless Mode]()
