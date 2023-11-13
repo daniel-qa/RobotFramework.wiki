@@ -1,5 +1,7 @@
 > p.s  Resource 檔案，如果在被呼叫的 keyword 檔案中，又再引入一次，會有名稱衝突的問題( Multiple keywords with name)
+
 > p.s  只要在主要呼叫的程式中，引入共用函式，其他的先註解
+
 > p.s  Resource 的 keyword 最好有預設值，避免空值時的異常狀況
 
 ### 资源文件
