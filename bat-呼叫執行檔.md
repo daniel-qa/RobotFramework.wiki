@@ -18,5 +18,4 @@ rem java -version
 java -Xms3g -Xmx4g -jar D:\\Software\\Sikulix\\sikulixide-2.0.5-win.jar
 
 REM java -jar D:\\Software\\Sikulix\\sikulixide-2.0.5-win.jar
-
 ```
