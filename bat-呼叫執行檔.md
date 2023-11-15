@@ -24,8 +24,6 @@ REM java -jar D:\\Software\\Sikulix\\sikulixide-2.0.5-win.jar
 * JVM 設定說明
 
 ```
-一般的要將-Xms和-Xmx選項設定為相同，建議堆的最大值設定為可用記憶體的最大值的80%。
-
 Heap : 就是Java程式碼可及的記憶體，是留給開發人員使用的
 
 Non-heap memory:JVM 本身使用的。執行期內GC不會釋放其空間。
