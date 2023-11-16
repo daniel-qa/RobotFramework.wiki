@@ -3,7 +3,7 @@
 SeleniumLibrary is a web testing library for Robot Framework. 
 ```
 
-### [Locating elements](https://github.com/daniel-qa/RobotFramework/wiki/Locating elements) 
+### [Locating elements]() 
 
 [Browser and Window](https://robotframework.org/SeleniumLibrary/SeleniumLibrary.html#Browser%20and%20Window)
 
