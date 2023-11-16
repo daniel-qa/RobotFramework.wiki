@@ -1,4 +1,4 @@
-# [Timeouts, waits, and delays](https://robotframework.org/SeleniumLibrary/SeleniumLibrary.html#Timeouts%2C%20waits%2C%20and%20delays)
+## [Timeouts, waits, and delays](https://robotframework.org/SeleniumLibrary/SeleniumLibrary.html#Timeouts%2C%20waits%2C%20and%20delays)
 
 * Implicit wait 隱式等待
 
@@ -10,7 +10,26 @@
 
 
 
-* [Set Selenium Implicit Wait](https://robotframework.org/SeleniumLibrary/SeleniumLibrary.html#Set%20Selenium%20Implicit%20Wait)
+## [Set Selenium Implicit Wait](https://robotframework.org/SeleniumLibrary/SeleniumLibrary.html#Set%20Selenium%20Implicit%20Wait)
+
+```
+rom selenium import webdriver
+
+# Initialize the WebDriver
+driver = webdriver.Chrome()
+
+# Set the implicit wait time
+driver.implicitly_wait(10)  # 10 seconds - adjust as needed
+
+# Use the WebDriver to navigate or interact with elements
+driver.get('https://www.example.com')
+
+# ...perform actions on the web page...
+
+# Close the browser window
+driver.quit()
+```
+
 
 ```
 
