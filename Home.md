@@ -3,11 +3,11 @@
 SeleniumLibrary is a web testing library for Robot Framework. 
 ```
 
-### [Locating elements](https://github.com/daniel-qa/RobotFramework/wiki/Locating-elements) 
+* [Locating elements](https://github.com/daniel-qa/RobotFramework/wiki/Locating-elements) 
 
 [Browser and Window](https://robotframework.org/SeleniumLibrary/SeleniumLibrary.html#Browser%20and%20Window)
 
-[Timeouts, waits, and delays](https://github.com/daniel-qa/RobotFramework/wiki/Timeouts,-waits,-and-delays)
+* [Timeouts, waits, and delays](https://github.com/daniel-qa/RobotFramework/wiki/Timeouts,-waits,-and-delays)
 
 [Run-on-failure functionality](https://robotframework.org/SeleniumLibrary/SeleniumLibrary.html#Run-on-failure%20functionality)
 
