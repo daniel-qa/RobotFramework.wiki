@@ -2,7 +2,7 @@
 
 * Implicit wait 隱式等待
 
-https://github.com/daniel-qa/RobotFramework/wiki/Set-Selenium-Implicit-Wait
+[Set Selenium Implicit Wait](https://github.com/daniel-qa/RobotFramework/wiki/Set-Selenium-Implicit-Wait)
 
 **隱式等待指定 Selenium 在搜尋元素時等待的最長時間。**
 
