@@ -4,9 +4,7 @@ https://ithelp.ithome.com.tw/articles/10296531?sc=iThelpR
 
 * [**Wait Until Element Is Enabled**](https://github.com/daniel-qa/RobotFramework/wiki/Wait-Until-Element-Is-Enabled)
 
-```
-  一等元件等待，用 Is Enabled
-```
+>  一等元件等待，用 Is Enabled
 
 
 * [**Wait Until Element Is Visible**](https://robotframework.org/SeleniumLibrary/SeleniumLibrary.html#Wait%20Until%20Element%20Is%20Visible)
