@@ -17,7 +17,8 @@ Example Test
     Close Browser
 ```
 
-
+***
+* PYTHON implicitly_wait
 ```
 driver.implicitly_wait(10) 
 ```
