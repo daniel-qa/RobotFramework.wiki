@@ -1,5 +1,7 @@
 https://ithelp.ithome.com.tw/articles/10296531?sc=iThelpR
 
+* [Set Selenium Implicit Wait]()
+
 * [**Wait Until Element Is Visible**](https://robotframework.org/SeleniumLibrary/SeleniumLibrary.html#Wait%20Until%20Element%20Is%20Visible)
 
    會等待直到指定的元素可見或達到可見狀態，**等待的時間不是事先固定的，而是由你設定的 timeout 決定**。
