@@ -1,6 +1,6 @@
 https://ithelp.ithome.com.tw/articles/10296531?sc=iThelpR
 
-* [Set Selenium Implicit Wait]()
+* [Set Selenium Implicit Wait](https://github.com/daniel-qa/RobotFramework/wiki/Set-Selenium-Implicit-Wait)
 
 * [**Wait Until Element Is Visible**](https://robotframework.org/SeleniumLibrary/SeleniumLibrary.html#Wait%20Until%20Element%20Is%20Visible)
 
