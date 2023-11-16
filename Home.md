@@ -7,7 +7,7 @@ SeleniumLibrary is a web testing library for Robot Framework.
 
 [Browser and Window](https://robotframework.org/SeleniumLibrary/SeleniumLibrary.html#Browser%20and%20Window)
 
-[Timeouts, waits, and delays](https://robotframework.org/SeleniumLibrary/SeleniumLibrary.html#Timeouts%2C%20waits%2C%20and%20delays)
+[Timeouts, waits, and delays](https://github.com/daniel-qa/RobotFramework/wiki/Timeouts,-waits,-and-delays)
 
 [Run-on-failure functionality](https://robotframework.org/SeleniumLibrary/SeleniumLibrary.html#Run-on-failure%20functionality)
 
