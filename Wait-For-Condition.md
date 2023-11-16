@@ -2,7 +2,7 @@ https://ithelp.ithome.com.tw/articles/10296531?sc=iThelpR
 
 * [**Set Selenium Implicit Wait**](https://github.com/daniel-qa/RobotFramework/wiki/Set-Selenium-Implicit-Wait)
 
-* [Wait Until Element Is Enabled]()
+* [Wait Until Element Is Enabled](https://robotframework.org/SeleniumLibrary/SeleniumLibrary.html#Wait%20Until%20Element%20Is%20Enabled)
 
 ```
 Wait Until Element Is Enabled    xpath=//img[contains(@src,'icon_student')]	
