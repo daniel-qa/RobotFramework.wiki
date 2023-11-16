@@ -1,6 +1,24 @@
 # Set Selenium Implicit Wait
 
 ```
+Set Selenium Implicit Wait    10    # Set the implicit wait to 10 seconds
+```
+
+* EX:
+```
+*** Settings ***
+Library    SeleniumLibrary
+
+*** Test Cases ***
+Example Test
+    Open Browser    https://www.example.com    Chrome
+    Set Selenium Implicit Wait    10    # Set the implicit wait to 10 seconds
+    # Perform other actions or tests
+    Close Browser
+```
+
+
+```
 driver.implicitly_wait(10) 
 ```
 
