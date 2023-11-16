@@ -1,6 +1,12 @@
 # Set Selenium Implicit Wait
 
 ```
+driver.implicitly_wait(10) 
+```
+
+EX:
+
+```
 from selenium import webdriver
 
 # Initialize the WebDriver
