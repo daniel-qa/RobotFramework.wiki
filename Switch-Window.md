@@ -1,3 +1,12 @@
+* EX: 切換到新分頁
+
+```
+    ${windows}=    Get Window Handles	
+    log    ${windows}
+    Switch Window    ${windows}[1]
+    Sleep    2s
+```
+
 ### [Switch Window](https://robotframework.org/SeleniumLibrary/SeleniumLibrary.html#Switch%20Window)
 
 * **Arguments**
