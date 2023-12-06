@@ -7,6 +7,13 @@
     Sleep    2s
 ```
 
+* 取得多少 Handles
+``` 
+${handles}    Get Window Handles
+${handles_count}    Get Length    ${handles}
+Log    Number of handles: ${handles_count}
+```
+
 ### [Switch Window](https://robotframework.org/SeleniumLibrary/SeleniumLibrary.html#Switch%20Window)
 
 * **Arguments**
