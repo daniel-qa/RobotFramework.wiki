@@ -13,6 +13,16 @@ ${handles}    Get Window Handles
 ${handles_count}    Get Length    ${handles}
 Log    Number of handles: ${handles_count}
 ```
+* 取得最新 Handle
+
+要获取最新的 handle，你可以使用Python的索引功能，因为Robot Framework中的列表是从零开始索引的。所以，要获取最后一个 handle（最新的 handle），你可以这样做：
+
+```
+${handles}    Get Window Handles
+${latest_handle}    Set Variable    ${handles}[${handles_count}-1]
+Log    Latest handle: ${latest_handle}
+```
+
 
 ### [Switch Window](https://robotframework.org/SeleniumLibrary/SeleniumLibrary.html#Switch%20Window)
 
