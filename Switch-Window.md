@@ -1,19 +1,16 @@
-* EX: 切換到新分頁
+* EX: 切換到最近新開分頁
 
 ```
-    ${windows}=    Get Window Handles	
-    log    ${windows}
-    Switch Window    ${windows}[1]
-    Sleep    2s
+    Log    切換新頁面
+    ${handles}    Get Window Handles
+    ${handles_count}    Get Length    ${handles}
+    ${latest_index}    Evaluate    ${handles_count}-1
+    ${latest_handle}    Set Variable    ${handles}[${latest_index}]
+    Log    Latest handle: ${latest_handle}
+    Switch Window    ${latest_handle}
 ```
 
-* 取得多少 Handles
-``` 
-${handles}    Get Window Handles
-${handles_count}    Get Length    ${handles}
-Log    Number of handles: ${handles_count}
-```
-* 取得最新 Handle
+* 取得最新 Handle (簡易版)
 
 要获取最新的 handle，你可以使用Python的索引功能，因为Robot Framework中的列表是从零开始索引的。所以，要获取最后一个 handle（最新的 handle），你可以这样做：
 
