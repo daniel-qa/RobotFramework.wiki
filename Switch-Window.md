@@ -20,6 +20,11 @@ ${latest_handle}    Set Variable    ${handles}[${handles_count}-1]
 Log    Latest handle: ${latest_handle}
 ```
 
+* 最新(待驗證)
+```
+    Log    切換到最近開的新視窗
+    Switch Window    NEW
+```
 
 ### [Switch Window](https://robotframework.org/SeleniumLibrary/SeleniumLibrary.html#Switch%20Window)
 
