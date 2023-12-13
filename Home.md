@@ -26,6 +26,7 @@ Open Google and Search
     Press Keys    name=q    \n   # \n 對應Enter鍵
     Sleep    3s
     # Go Back         # 回到上一頁
+    # Press Keys	   button    RETURN		# Pressing "ENTER" key to element. 
 
 *** Keywords ***
 關閉Browser
