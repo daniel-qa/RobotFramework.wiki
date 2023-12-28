@@ -90,3 +90,5 @@ Open Google and Search
 * [Headless Mode](https://github.com/daniel-qa/RobotFramework/wiki/Headless-Mode)
 
 * [Capture Page Screenshot](https://github.com/daniel-qa/RobotFramework/wiki/Capture-Page-Screenshot)
+
+* [Flip-flop]()
