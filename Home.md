@@ -27,6 +27,8 @@ Open Google and Search
     Sleep    3s
     # Go Back         # 回到上一頁
     # Press Keys	   button    RETURN		# Pressing "ENTER" key to element. 
+    # ${string1} =    Evaluate    "Hello, " + "World!"    # 使用 + 來組合字串
+    # Log		${string1}
 
 *** Keywords ***
 關閉Browser
