@@ -28,8 +28,9 @@ Open Google and Search
     # Go Back         # 回到上一頁
     # Press Keys	   button    RETURN		# Pressing "ENTER" key to element. 
     # ${string1} =    Evaluate    "Hello, " + "World!"    # 使用 + 來組合字串
-    # ${string_number} =    Convert To String    ${number}
     # Log		${string1}
+    # ${string_number} =    Convert To String    ${number}
+
 
 *** Keywords ***
 關閉Browser
