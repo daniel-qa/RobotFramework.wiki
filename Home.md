@@ -29,6 +29,7 @@ Open Google and Search
     # Press Keys	   button    RETURN		# Pressing "ENTER" key to element. 
     # ${string1} =    Evaluate    "Hello, " + "World!"    # 使用 + 來組合字串
     ${string} =    Evaluate    ${param1} + ${param2}    # 使用 + 來組合字串
+    ${string} =    Evaluate    "xpath=//div[contains(text(),'" + ${param1} + " ')]" 
     Log		${string}
     # Log		${string1}
     # ${string_number} =    Convert To String    ${number}
