@@ -42,7 +42,7 @@ Open Google and Search
 ```
 > 通常，表格的每一列的值之間應使用至少兩個空格來區分。
 
-* [瀏覽器設定]()
+* [瀏覽器設定](https://github.com/daniel-qa/RobotFramework/wiki/%E7%80%8F%E8%A6%BD%E5%99%A8%E8%A8%AD%E5%AE%9A)
 
 * [字串處理](https://github.com/daniel-qa/RobotFramework/wiki/%E5%AD%97%E4%B8%B2%E8%99%95%E7%90%86)
 
