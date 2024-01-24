@@ -1,4 +1,15 @@
 ### 執行 javascript
+
+
+* HTML DOM querySelector() Method
+```
+# Execute JavaScript to simulate clicking on an element using CSS selector
+Execute JavaScript  document.querySelector('button[id="myButton"]').click();
+
+# Alternatively, using CSS selector directly
+# Execute JavaScript  document.querySelector('button#myButton').click();
+```
+
 ```
 Execute JavaScript    document.querySelector('.ivu-upload-input').value = 'D:\daniel\Pictures\Princeton.jpg';
 ```
