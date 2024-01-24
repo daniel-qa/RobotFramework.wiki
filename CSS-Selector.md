@@ -1,5 +1,13 @@
+* RF 中執行 javascript ，使用 querySelector 進行 DOM click
+```
+# Execute JavaScript to simulate clicking on an element using CSS selector
+Execute JavaScript  document.querySelector('button[id="myButton"]').click();
 
- ### 使用CSS選擇器來找到並點擊"Login"按鈕
+# Alternatively, using CSS selector directly
+Execute JavaScript  document.querySelector('button#myButton').click();
+```
+
+### 使用CSS選擇器來找到並點擊"Login"按鈕
 ```
 Click Element    css=#loginButton
 ```
