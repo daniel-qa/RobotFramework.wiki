@@ -1,7 +1,7 @@
 ### 執行 javascript
 
 
-* HTML DOM querySelector() Method
+* DOM **querySelector()** Method
 ```
 # Execute JavaScript to simulate clicking on an element using CSS selector
 Execute JavaScript  document.querySelector('button[id="myButton"]').click();
