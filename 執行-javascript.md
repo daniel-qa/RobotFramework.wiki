@@ -1,6 +1,11 @@
 ### 執行 javascript
 
 
+* DOM XPATH 點擊
+```
+document.evaluate('//label[@title="問卷"]', document, null, XPathResult.FIRST_ORDERED_NODE_TYPE, null).singleNodeValue.click();
+```
+
 * DOM **querySelector()** Method
 ```
 # Execute JavaScript to simulate clicking on an element using CSS selector
