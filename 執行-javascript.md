@@ -3,7 +3,7 @@
 
 * DOM XPATH 點擊
 ```
-document.evaluate('//label[@title="問卷"]', document, null, XPathResult.FIRST_ORDERED_NODE_TYPE, null).singleNodeValue.click();
+Execute JavaScript  document.evaluate('//label[@title="問卷"]', document, null, XPathResult.FIRST_ORDERED_NODE_TYPE, null).singleNodeValue.click();
 ```
 
 * DOM **querySelector()** Method
