@@ -9,7 +9,7 @@ Execute JavaScript  document.evaluate('//label[@title="問卷"]', document, null
 * DOM CSS 點擊
 
 ```
-Execute JavaScript  document.querySelector('.stu-mgt-header .tab-box .pane:nth-child(2)').click();
+Execute JavaScript  document.querySelector('.sc-container .stu-mgt-header .tab-box .pane:nth-child(2)').click();
 ```
 
 * DOM **querySelector()** Method
