@@ -6,6 +6,12 @@
 Execute JavaScript  document.evaluate('//label[@title="問卷"]', document, null, XPathResult.FIRST_ORDERED_NODE_TYPE, null).singleNodeValue.click();
 ```
 
+* DOM CSS 點擊
+
+```
+Execute JavaScript  document.querySelector('.stu-mgt-header .tab-box .pane:nth-child(2)').click();
+```
+
 * DOM **querySelector()** Method
 ```
 # Execute JavaScript to simulate clicking on an element using CSS selector
