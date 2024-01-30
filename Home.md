@@ -42,7 +42,14 @@ Open Google and Search
 ```
 > 通常，表格的每一列的值之間應使用至少兩個空格來區分。
 
-* [瀏覽器設定](https://github.com/daniel-qa/RobotFramework/wiki/%E7%80%8F%E8%A6%BD%E5%99%A8%E8%A8%AD%E5%AE%9A)
+* [視窗控制]()
+
+> - [瀏覽器設定](https://github.com/daniel-qa/RobotFramework/wiki/%E7%80%8F%E8%A6%BD%E5%99%A8%E8%A8%AD%E5%AE%9A)
+
+> - [Switch Window](https://github.com/daniel-qa/RobotFramework/wiki/Switch-Window)
+
+> - [Check Current Browser](https://github.com/daniel-qa/RobotFramework/wiki/Check-Current-Browser)
+
 
 * [字串處理](https://github.com/daniel-qa/RobotFramework/wiki/%E5%AD%97%E4%B8%B2%E8%99%95%E7%90%86)
 
@@ -92,9 +99,6 @@ Open Google and Search
 
 * [Get Element](https://github.com/daniel-qa/RobotFramework/wiki/Get-Element)
 
-* [Switch Window](https://github.com/daniel-qa/RobotFramework/wiki/Switch-Window)
-
-* [Check Current Browser](https://github.com/daniel-qa/RobotFramework/wiki/Check-Current-Browser)
 
 * [Handle Alert](https://github.com/daniel-qa/RobotFramework/wiki/Handle-Alert)
 
