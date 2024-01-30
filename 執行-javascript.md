@@ -1,6 +1,5 @@
 ### 執行 javascript
 
-
 * DOM XPATH 點擊
 ```
 Execute JavaScript  document.evaluate('//label[@title="問卷"]', document, null, XPathResult.FIRST_ORDERED_NODE_TYPE, null).singleNodeValue.click();
@@ -24,6 +23,15 @@ Execute JavaScript  document.querySelector('button[id="myButton"]').click();
 ```
 Execute JavaScript    document.querySelector('.ivu-upload-input').value = 'D:\daniel\Pictures\Princeton.jpg';
 ```
+
+* 移除 Class 
+
+> removeAttribute()
+
+```
+Execute JavaScript  document.querySelector(".lock-mask").removeAttribute('class');
+```
+
 
 ### arguments[0].click()
 ```
