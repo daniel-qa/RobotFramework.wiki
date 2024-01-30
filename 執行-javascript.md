@@ -24,7 +24,7 @@ Execute JavaScript  document.querySelector('button[id="myButton"]').click();
 Execute JavaScript    document.querySelector('.ivu-upload-input').value = 'D:\daniel\Pictures\Princeton.jpg';
 ```
 
-* 移除 Class 
+* 移除屬性
 
 > removeAttribute()
 
