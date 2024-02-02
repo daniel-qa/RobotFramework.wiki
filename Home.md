@@ -22,6 +22,7 @@ Open Google and Search
     # Go To           ${URL}
     # Reload Page                      # 刷新页面 
     # Execute JavaScript    location.reload()
+    # Capture Page Screenshot
     Input Text    name=q    自動化測試
     Press Keys    name=q    \n   # \n 對應Enter鍵
     Sleep    3s
