@@ -5,7 +5,7 @@ Robot Framework 可以接受命令列界面 (CLI) 參數作為變數。
 
 您可以使用 **-v 或 --variable 選項來定義變數**，並在執行測試套件時將其傳遞給 Robot Framework。
 
-* 例如，假設您有一個名為 example.robot 的測試套件，您想要在執行時傳遞一個名為 username 的變數，您可以這樣做：
+* 例如，假設您有一個名為 **example.robot** 的測試套件，您想要在執行時傳遞一個名為 **username** 的變數，您可以這樣做：
 
 ```
 robot -v username:myusername example.robot
