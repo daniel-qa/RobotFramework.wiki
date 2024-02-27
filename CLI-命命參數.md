@@ -1,5 +1,11 @@
 # CLI 命命參數
 
+```
+robot --variable OS:Linux --variable IP:10.0.0.42 my_test_suite_file.robot
+```
+
+
+***
 
 Robot Framework 可以接受命令列界面 (CLI) 參數作為變數。
 
