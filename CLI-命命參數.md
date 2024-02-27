@@ -11,7 +11,7 @@ Robot Framework 可以接受命令列界面 (CLI) 參數作為變數。
 robot -v username:myusername example.robot
 ```
 
-在這個例子中，-v username:myusername 將名為 username 的變數設置為 myusername。
+在這個例子中，**-v username:myusername** 將名為 username 的變數設置為 myusername。
 您可以在您的測試套件中使用這個變數。
 
 在 Robot Framework 測試套件中，您可以**通過使用 ${variable_name} 來引用這些變數**。
