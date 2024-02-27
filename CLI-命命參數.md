@@ -24,4 +24,4 @@ Example Test
     Log    Username is:  ${username}
 
 ```
-這樣，當您執行測試套件時，${username} 將被替換為您在命令列中定義的值，即 myusername。
+這樣，當您執行測試套件時，**${username} 將被替換為您在命令列中定義的值，即 myusername**。
