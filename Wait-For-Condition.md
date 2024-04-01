@@ -17,12 +17,13 @@ https://ithelp.ithome.com.tw/articles/10296531?sc=iThelpR
 *** Test Cases ***
 Example Test
     Open Browser  https://example.com  chrome
-    Wait Until Element Is Visible  xpath://div[@id='exampleDiv']  timeout=10s
+    Wait Until Element Is Visible    xpath://div[@id='exampleDiv']  timeout=10s
+    Wait Until Element Is Visible    id=tmdID    10s
 ```
 * **Wait Until Element Is Clickable**
 
 ```
-    ${element} =  Wait Until Element Is Clickable  //button[@id='myButton']    
+    ${element} =  Wait Until Element Is Clickable  //button[@id='myButton']
 ```
 * **Wait Until Element Is Visible**  
 
