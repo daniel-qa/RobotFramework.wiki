@@ -19,6 +19,7 @@ ImplicitWait Test
     input text    xpath://input[@id="txtUsername"]  Admin
     input text    xpath://input[@id="txtPassword"]  admin123
     click element    xpath://input[@id="btnLogin"]
+
 ExplicitWait Test
     go to        https://demo.anhtester.com/
     maximize browser window
