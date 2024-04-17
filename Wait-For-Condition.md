@@ -8,7 +8,22 @@ ImplicitWait Test
     ${implicit_wait}=   get selenium implicit wait      #will give default implicit 
 
 ```
-
+```
+ImplicitWait Test
+    ${implicit_wait}=   get selenium implicit wait      #will give default implicit wait that is set
+    log to console    ${implicit_wait}      #will print the default implicit wait
+    set selenium implicit wait    10seconds     #will set a new implicit wait time
+    open browser    ${url}  ${browser}
+    maximize browser window
+    input text    xpath://input[@id="txtUsername"]  Admin
+    input text    xpath://input[@id="txtPassword"]  admin123
+    click element    xpath://input[@id="btnLogin"]
+ExplicitWait Test
+    go to        https://demo.anhtester.com/
+    maximize browser window
+    wait until page does not contain    OrangeHRM
+    wait until page contains    Selenium Easy - Best Demo website to practice Selenium 
+```
 
 
 ***
