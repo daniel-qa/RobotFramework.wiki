@@ -26,8 +26,21 @@ ExplicitWait Test
     wait until page does not contain    OrangeHRM
     wait until page contains    Selenium Easy - Best Demo website to practice Selenium 
 ```
+***
 
+## 設定隱式等待時間
 
+這將設置隱式等待時間為20秒。這樣一來，在使用SeleniumLibrary的任何關鍵字時，如果元素沒有立即被找到，Selenium將等待最多20秒。
+
+```
+*** Settings ***
+Library  SeleniumLibrary  implicit_wait=20.0
+
+*** Test Cases ***
+Testing implicit wait
+    Open browser  http://www.google.com  chrome
+    Wait until page does not contain element  //iDontExist
+```
 ***
 
 
@@ -117,18 +130,5 @@ Seach Repeat
 ```
 
 
-***
 
-## 設定隱式等待時間
 
-這將設置隱式等待時間為20秒。這樣一來，在使用SeleniumLibrary的任何關鍵字時，如果元素沒有立即被找到，Selenium將等待最多20秒。
-
-```
-*** Settings ***
-Library  SeleniumLibrary  implicit_wait=20.0
-
-*** Test Cases ***
-Testing implicit wait
-    Open browser  http://www.google.com  chrome
-    Wait until page does not contain element  //iDontExist
-```
