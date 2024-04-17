@@ -13,6 +13,7 @@ ${url}  https://opensource-demo.orangehrmlive.com/
 ImplicitWait Test
     ${implicit_wait}=   get selenium implicit wait      #will give default implicit wait that is set
     log to console    ${implicit_wait}      #will print the default implicit wait
+
     set selenium implicit wait    10seconds     #will set a new implicit wait time
     open browser    ${url}  ${browser}
     maximize browser window
