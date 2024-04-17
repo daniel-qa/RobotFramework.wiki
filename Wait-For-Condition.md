@@ -26,6 +26,14 @@ ExplicitWait Test
     wait until page does not contain    OrangeHRM
     wait until page contains    Selenium Easy - Best Demo website to practice Selenium 
 ```
+p.s 如果有兩個引入 SeleniumLibrary，則先讀取第一個設定值，implicit_wait = 5秒
+
+```
+Library  SeleniumLibrary  implicit_wait=5.0
+Library  SeleniumLibrary 
+```
+
+
 ***
 
 ## 設定隱式等待時間
