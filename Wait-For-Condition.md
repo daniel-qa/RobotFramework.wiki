@@ -4,11 +4,12 @@
 * 取得目前的隱式等待設定值
 
 ```
-ImplicitWait Test
-    ${implicit_wait}=   get selenium implicit wait      #will give default implicit 
-
-```
-```
+*** Settings ***
+Library    SeleniumLibrary 
+*** Variables ***
+${browser}  chrome
+${url}  https://opensource-demo.orangehrmlive.com/
+*** Test Cases ***
 ImplicitWait Test
     ${implicit_wait}=   get selenium implicit wait      #will give default implicit wait that is set
     log to console    ${implicit_wait}      #will print the default implicit wait
