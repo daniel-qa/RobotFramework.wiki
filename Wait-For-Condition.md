@@ -1,3 +1,15 @@
+* 取得目前的隱式等待設定值
+
+
+```
+ImplicitWait Test
+    ${implicit_wait}=   get selenium implicit wait      #will give default implicit 
+
+```
+
+***
+
+
 https://ithelp.ithome.com.tw/articles/10296531?sc=iThelpR
 
 * [**Set Selenium Implicit Wait**](https://github.com/daniel-qa/RobotFramework/wiki/Set-Selenium-Implicit-Wait)
