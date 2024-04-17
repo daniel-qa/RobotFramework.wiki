@@ -1,5 +1,7 @@
-* 取得目前的隱式等待設定值
 
+# 如何在 Robot Framework 中處理等待（隱式和顯式） [#](https://www.neovasolutions.com/2022/08/12/how-to-handle-waits-implicit-and-explicit/)
+
+* 取得目前的隱式等待設定值
 
 ```
 ImplicitWait Test
