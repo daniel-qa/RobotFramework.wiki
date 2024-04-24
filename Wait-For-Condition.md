@@ -33,6 +33,10 @@ p.s 如果有兩個引入 SeleniumLibrary，則先讀取第一個設定值，imp
 Library  SeleniumLibrary  implicit_wait=5.0
 Library  SeleniumLibrary 
 ```
+## 設定顯示等待
+
+
+
 
 
 ***
