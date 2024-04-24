@@ -35,6 +35,7 @@ Library  SeleniumLibrary
 ```
 ## 設定顯示等待
 
+Explicit Wait: 
 
 
 
