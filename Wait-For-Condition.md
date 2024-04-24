@@ -38,6 +38,20 @@ Library  SeleniumLibrary
 Explicit Wait: 
 
 
+```
+# 等待下一题按钮出现，等待时间为10秒
+Wait Until Element Is Visible    css=.pageCtl2 button:nth-child(2)    timeout=10s
+
+# 判断下一题按钮是否启用
+${next_button_enabled}    Run Keyword And Return Status    Element Should Be Enabled    css=.pageCtl2 button:nth-child(2)
+
+# 如果按钮启用，输出日志
+Run Keyword If    '${next_button_enabled}' == 'True'    Log    下一题按钮已启用
+
+# 如果按钮未启用，输出日志
+Run Keyword If    '${next_button_enabled}' == 'False'    Log    下一题按钮未启用
+```
+
 
 
 ***
