@@ -15,3 +15,10 @@
 当你在浏览器中打开一个链接并创建一个新窗口时，每个窗口都有一个唯一的窗口句柄。在这种情况下，你可以使用窗口句柄来区分和操作每个窗口。
 
 你可以使用 **Get Window Identifiers** 关键字获取所有窗口的句柄列表，并使用它们来**切换到指定的窗口、执行操作**等。
+
+## 操作指令
+
+* This will take you to the latest window launched.
+```
+Switch Window  locator=NEW
+```
