@@ -16,6 +16,26 @@
 
 你可以使用 **Get Window Identifiers** 关键字获取所有窗口的句柄列表，并使用它们来**切换到指定的窗口、执行操作**等。
 
+*  查找視窗
+
+```
+Handle Lookup Window
+```
+在 Robot Framework 的 SeleniumLibrary 中，可以使用 Handle Lookup Window 关键字来查找窗口或标签页的句柄（窗口标识符）。
+
+这个关键字通常用于查找与指定条件匹配的窗口，例如标题或 URL。它会返回第一个匹配条件的窗口句柄。如果找不到匹配的窗口，则会返回一个特殊值 None。
+
+```
+handle Lookup Window    locator
+```
+locator：指定要匹配的窗口的条件，可以是标题、URL 或其他属性。可以使用通配符 * 匹配模糊条件。
+例如，如果要查找标题为 "Example" 的窗口，可以这样使用：
+
+```
+${handle}=    Handle Lookup Window    Example
+```
+这将返回第一个标题为 "Example" 的窗口的句柄，如果找不到匹配的窗口，则返回 None。
+
 ## 操作指令
 
 * This will take you to the latest window launched.
