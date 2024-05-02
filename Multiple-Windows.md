@@ -32,3 +32,10 @@ Switch Window  title:New Window
 Select Window    locator=Certificate
 ```
 
+* Use Handles Index To Switch Windows 
+
+```
+ Switch Window   ${handles}[0]
+ Element Text Should Be  tag:h3  Opening a new window  timeout=5
+ Switch Window  ${handles}[1]
+```
