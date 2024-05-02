@@ -26,3 +26,9 @@ Switch Window  locator=NEW
 ```
 Switch Window  title:New Window
 ```
+
+* Use locator Switch Windows
+```
+Select Window    locator=Certificate
+```
+
