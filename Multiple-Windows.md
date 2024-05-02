@@ -1,9 +1,11 @@
 # [Multiple Browser](https://github.com/daniel-qa/RobotFramework/wiki/Multiple-Browser)
 
-使用 webdriver
+使用多個 webdriver
 
 
+# Multiple Window
 
+一個 webdriver，操控多個 windows
 
 
 ***
@@ -31,7 +33,7 @@ Open Multiple Windows
 ```
 
 
-# Multiple Windows
+## Multiple Windows
 
 * 新分頁和獨立新視窗的差異
 
