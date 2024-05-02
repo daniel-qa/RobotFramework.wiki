@@ -43,5 +43,17 @@ Test Case 2
     Switch Browser    index=1
     [Do Something else with window2]
 
+```
 
+* 查看多少 index
+
+```
+*** Test Cases ***
+Count Windows and Switch
+    Open Browser    http://www.example.com    Chrome
+    ${handles}=    Get Window Handles
+    Log    Found ${len(handles)} windows
+    :FOR    ${index}    IN RANGE    ${len(handles)}
+    \    Switch Browser    index=${index}
+    \    [Do Something with window ${index}]
 ```
