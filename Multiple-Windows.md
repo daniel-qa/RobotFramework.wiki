@@ -14,12 +14,10 @@ Open Multiple Windows
 	Sleep    3s
 	
 	Switch Window    title=Example Domain
-
+	Sleep    5s	
+	Switch Window    NEW
 	Sleep    5s
-	
-	Switch Window    NEW 
-	
-	Sleep    5s
+        Switch Window    Main
 ```
 
 
