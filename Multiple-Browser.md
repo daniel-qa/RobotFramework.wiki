@@ -32,15 +32,16 @@ Library    SeleniumLibrary
 
 *** Test Cases ***
 Test Case 1
-    Open Browser    http://www.example.com    Chrome    alias=window1
+    Open Browser    http://www.example.com    Chrome
     [Do Something with window1]
-    Switch Browser    window1
+    Switch Browser    index=0
     [Do Something else with window1]
 
 Test Case 2
-    Open Browser    http://www.example2.com    Firefox    alias=window2
+    Open Browser    http://www.example2.com    Firefox
     [Do Something with window2]
-    Switch Browser    window2
+    Switch Browser    index=1
     [Do Something else with window2]
+
 
 ```
