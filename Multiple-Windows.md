@@ -22,3 +22,7 @@
 ```
 Switch Window  locator=NEW
 ```
+* Use Title Switch Windows
+```
+Switch Window  title:New Window
+```
