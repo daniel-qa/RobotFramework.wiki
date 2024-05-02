@@ -1,5 +1,28 @@
 * 切換子視窗 [#](https://qaautomation.expert/2023/05/03/how-to-handle-multiple-windows-in-robot-framework/)
 
+* 開新分頁，切換視窗
+
+```
+*** Settings ***
+Library    SeleniumLibrary
+
+*** Test Cases ***
+Open Multiple Windows
+    Open Browser    http://www.example.com    Chrome    alias=window1
+    Execute JavaScript    window.open("http://www.google.com", "_blank")
+    
+	Sleep    3s
+	
+	Switch Window    title=Example Domain
+
+	Sleep    5s
+	
+	Switch Window    NEW 
+	
+	Sleep    5s
+```
+
+
 # Multiple Windows
 
 * 新分頁和獨立新視窗的差異
