@@ -11,7 +11,7 @@ Library    SeleniumLibrary
 *** Test Cases ***
 Test Case 1
 
-    Open Browser    http://www.example.com    Chrome     alias=window1	
+        Open Browser    http://www.example.com    Chrome     alias=window1	
 	Open Browser    http://www.google.com    Chrome     alias=window2    
     
 	Switch Browser    window1	
