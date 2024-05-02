@@ -5,7 +5,7 @@
 
 # Multiple Window
 
-一個 webdriver，操控多個 windows
+一個 webdriver，操控多個 windows ( 新分頁)
 
 
 ***
