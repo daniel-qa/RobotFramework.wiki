@@ -12,27 +12,29 @@ Set Test Variable    ${my_test_var}    I'm a test case variable
   ${my_keyword_var}    Set Variable    Hello Keyword
 ```
 ***
+
 ```
-    Log  檢查學生名單是否有下載
+Log  檢查學生名單是否有下載
+
+${found}=    Set Variable    ${False}    # 初始化变量 found 为 False
+
+FOR    ${file}    IN    @{files}
 	
-    ${found}=    Set Variable    ${False}    # 初始化变量 found 为 False
+	#Log    ${file}
 	
-    FOR    ${file}    IN    @{files}
-	    
-		#Log    ${file}
-		
-		Log    條件判斷
-		${is_excel}=    Evaluate    '${file}'.endswith('.xlsx')
-		${contains_student}=    Evaluate    ('學生名單' in '${file}') or ('学生名单' in '${file}') or ('Student List' in '${file}')
-            	
-		Run Keyword If    ${is_excel} and ${contains_student}    Set Test Variable    ${found}    ${TRUE}    # 如果找到，将 found 设置为 True			
-		
-    END
+	Log    條件判斷
+	${is_excel}=    Evaluate    '${file}'.endswith('.xlsx')
+	${contains_student}=    Evaluate    ('學生名單' in '${file}') or ('学生名单' in '${file}') or ('Student List' in '${file}')
+			
+	Run Keyword If    ${is_excel} and ${contains_student}    Set Test Variable    ${found}    ${TRUE}    # 如果找到，将 found 设置为 True			
 	
-    Run Keyword Unless    ${found}    Fail    No student list Excel file found in directory ${directory}
-	
-    Log    已下載學生名單
+END
+
+Run Keyword Unless    ${found}    Fail    No student list Excel file found in directory ${directory}
+
+Log    已下載學生名單
 ```	
+	
 
 ***
 ```
