@@ -29,9 +29,9 @@ Set Test Variable    ${my_test_var}    I'm a test case variable
 		
     END
 	
-	Run Keyword Unless    ${found}    Fail    No student list Excel file found in directory ${directory}
+    Run Keyword Unless    ${found}    Fail    No student list Excel file found in directory ${directory}
 	
-	Log    已下載學生名單
+    Log    已下載學生名單
 ```	
 
 ***
