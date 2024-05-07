@@ -29,6 +29,7 @@ from selenium.webdriver.chrome.options import Options
 class Browser(unittest.TestCase):
    def setUp(self):
        PATH = "/Users/macbookair/Desktop/how_download_files_selenium_python/download"
+
        #Google Chrome
        options = Options()
        prefs = {"download.default_directory" : PATH}
