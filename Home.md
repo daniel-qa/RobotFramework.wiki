@@ -43,6 +43,8 @@ Open Google and Search
 ```
 > 通常，表格的每一列的值之間應使用至少兩個空格來區分。
 
+* [Chrome Option 設定]()
+
 * [CLI 命命參數](https://github.com/daniel-qa/RobotFramework/wiki/CLI-%E5%91%BD%E5%91%BD%E5%8F%83%E6%95%B8) 
 
 
