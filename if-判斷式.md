@@ -1,6 +1,14 @@
 https://www.cnblogs.com/vincy0428/p/15337619.html
 
 ### if else 範例
+
+* 執行多行
+```
+Run Keyword If  ${condition}  Keyword1
+...  AND  Keyword2
+...  AND  Keyword3
+```
+
 ```
   ${variable}    Set Variable  None
   Run Keyword If  "${variable}"=="None"    Keyword1    ELSE    Keyword2
