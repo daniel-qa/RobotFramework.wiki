@@ -83,7 +83,7 @@ Open Google and Search
 
 * [使用 keywords](https://github.com/daniel-qa/RobotFramework/wiki/%E4%BD%BF%E7%94%A8-keywords)
 
-> - [使用 python Library](https://github.com/daniel-qa/RobotFramework/blob/main/%E4%BD%BF%E7%94%A8%20python%20Library/CustomLibrary.py)
+> - [使用 python Library](https://github.com/daniel-qa/RobotFramework/wiki/%E4%BD%BF%E7%94%A8-python-Library)
 
 * [使用 Resource](https://github.com/daniel-qa/RobotFramework/wiki/%E4%BD%BF%E7%94%A8-Resource)
 
