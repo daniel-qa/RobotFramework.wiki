@@ -2,11 +2,15 @@ https://www.cnblogs.com/vincy0428/p/15337619.html
 
 ### if else 範例
 
-* 執行多行
+* run keyword if 多个执行语句使用：
+
+注意点：关键字连接的 “and” 使用小写，使用大写就会包语法错误：
+
+SyntaxError: invalid syntax (<string>, line 1)
 ```
-Run Keyword If  ${condition}  Keyword1
-...  AND  Keyword2
-...  AND  Keyword3
+*** Test Cases ***
+demo case
+    Run Keyword If  ${True}   run keywords    log    yes    AND    log    NO
 ```
 
 ```
