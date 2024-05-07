@@ -3,7 +3,7 @@ https://jolivehodehou.medium.com/how-to-download-file-using-selenium-python-6a31
 
 # Chrome Option 設定  
 
-``
+```
 #Google Chrome
        options = Options()
        prefs = {"download.default_directory" : PATH}
