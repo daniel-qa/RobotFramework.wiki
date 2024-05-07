@@ -18,7 +18,7 @@ download.default_directory：允許修改預設下載目錄。預設下載資料
 
 add_experimental_option：允許使用者將這些首選項新增至其 Selenium webdriver 物件。
 
-我們的conftest.py檔案現在應該如下所示：
+我們的 conftest.py 檔案現在應該如下所示：
 
 ```
 
