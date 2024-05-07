@@ -1,5 +1,11 @@
 https://docs.robotframework.org/docs/variables
 
+* 設定 True/Flase
+
+```
+${found}=    Set Variable    ${False} 
+```
+
 * 變數只在 Test Case 中存在
 ```
 ${my_local_var}    Set Variable    Hello World
