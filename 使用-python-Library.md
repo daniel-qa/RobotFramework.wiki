@@ -1,6 +1,9 @@
 # 使用 python Library
 
 python 採用一般 function 寫法，robot framkwork 引入，使用下列方式
+
+* robot 引用
+
 ```
 *** Settings ***
 Library    CustomLibrary.py
