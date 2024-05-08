@@ -85,7 +85,7 @@ Open Google and Search
 
 > - [使用 python Library](https://github.com/daniel-qa/RobotFramework/wiki/%E4%BD%BF%E7%94%A8-python-Library)
 
-> - [調用 python ]()
+> - [調用 python ](https://github.com/daniel-qa/RobotFramework/wiki/%E8%AA%BF%E7%94%A8-python)
 
 * [使用 Resource](https://github.com/daniel-qa/RobotFramework/wiki/%E4%BD%BF%E7%94%A8-Resource)
 
