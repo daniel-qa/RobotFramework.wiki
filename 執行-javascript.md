@@ -1,5 +1,12 @@
 ### 執行 javascript
 
+* 清除輸入框
+
+```
+xecute JavaScript    document.querySelector('.input-field').value='';
+```
+
+
 * DOM XPATH 點擊
 ```
 Execute JavaScript  document.evaluate('//label[@title="問卷"]', document, null, XPathResult.FIRST_ORDERED_NODE_TYPE, null).singleNodeValue.click();
