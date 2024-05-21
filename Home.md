@@ -57,6 +57,7 @@ Open Google and Search
 
 > - [Check Current Browser](https://github.com/daniel-qa/RobotFramework/wiki/Check-Current-Browser)
 
+* [輸入框處理](https://github.com/daniel-qa/RobotFramework/wiki/%E8%BC%B8%E5%85%A5%E6%A1%86%E8%99%95%E7%90%86)
 
 * [字串處理](https://github.com/daniel-qa/RobotFramework/wiki/%E5%AD%97%E4%B8%B2%E8%99%95%E7%90%86)
 
