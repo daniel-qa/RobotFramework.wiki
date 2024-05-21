@@ -24,6 +24,7 @@ Open Google and Search
     # Execute JavaScript    location.reload()
     # Capture Page Screenshot
     Input Text    name=q    自動化測試
+    # Clear Element Text    name=q 
     Press Keys    name=q    \n   # \n 對應Enter鍵
     Sleep    3s
     # Go Back         # 回到上一頁
