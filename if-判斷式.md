@@ -2,6 +2,8 @@ https://www.cnblogs.com/vincy0428/p/15337619.html
 
 ## Run Keyword If
 
+keyword 的用法，等同於 python 的 function，也可接參數
+
 ```
 *** Settings ***
 Library           SeleniumLibrary
