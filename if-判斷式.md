@@ -11,8 +11,8 @@ Library           SeleniumLibrary
 *** Test Cases ***
 Check Element and Execute Keyword
     Open Browser    https://example.com    chrome
-    ${element_present}    Page Should Contain Element    xpath=//button[contains(text(),'Click Me')]
-    Run Keyword If    ${element_present}    Click Button    xpath=//button[contains(text(),'Click Me')]
+    ${element_present}    Page Should Contain Element    xpath=//a[contains(@href,'example')]
+    Run Keyword If    ${element_present}    Click Button    xpath=//a[@href,'example')]
     Close Browser
 
 *** Keywords ***
