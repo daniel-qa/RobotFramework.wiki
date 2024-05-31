@@ -12,11 +12,11 @@ Library           SeleniumLibrary
 Check Element and Execute Keyword
     Open Browser    https://example.com    chrome
     ${element_present}    Page Should Contain Element    xpath=//a[contains(@href,'example')]
-    Run Keyword If    ${element_present}    Click Button    xpath=//a[@href,'example')]
+    Run Keyword If    ${element_present}    Click Link    xpath=//a[@href,'example')]
     Close Browser
 
 *** Keywords ***
-Click Button
+Click Link
     [Arguments]    ${locator}
     Click Element    ${locator}
 ```
