@@ -1,5 +1,25 @@
 https://www.cnblogs.com/vincy0428/p/15337619.html
 
+## Run Keyword If
+
+```
+*** Settings ***
+Library           SeleniumLibrary
+
+*** Test Cases ***
+Check Element and Execute Keyword
+    Open Browser    https://example.com    chrome
+    ${element_present}    Page Should Contain Element    xpath=//button[contains(text(),'Click Me')]
+    Run Keyword If    ${element_present}    Click Button    xpath=//button[contains(text(),'Click Me')]
+    Close Browser
+
+*** Keywords ***
+Click Button
+    [Arguments]    ${locator}
+    Click Element    ${locator}
+```
+
+
 ### if else 範例
 
 * run keyword if 多个执行语句使用：
