@@ -18,4 +18,8 @@ Close Specific Browser Using Alias
     
     # 关闭窗口
     Close Browser
+ 
+    # 切回原本 Browser
+    Switch Browser    first_browser
+
 ```	
