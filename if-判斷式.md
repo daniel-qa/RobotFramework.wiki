@@ -110,6 +110,12 @@ Test_001                                                              str=abc
 Test_001                                                              | PASS |
 ```
 
+* 檢查字串包含子字串
+
+```
+run keyword if    'a' in 'abc'   log to console    success
+```
+
 ### 檢查元件是否存在，存在則執行 Keyword
 
 * **Run Keyword And Return Status**
