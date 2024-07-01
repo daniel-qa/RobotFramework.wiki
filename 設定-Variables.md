@@ -1,6 +1,6 @@
 https://docs.robotframework.org/docs/variables
 
-* **${EMPTY}**
+## **${EMPTY}**
 
 在Robot Framework中，${EMPTY}是一個特殊的變數，表示一個空的字串或空值。這在設置變數初始值或在需要明確指定空值的情況下很有用
 
