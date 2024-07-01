@@ -2,7 +2,14 @@ https://www.cnblogs.com/vincy0428/p/15337619.html
 
 ## Run Keyword If
 
-keyword 的用法，等同於 python 的 function，也可接參數
+*  依 True/False 設定變數
+```
+    Run Keyword If    '${contains_net}' == 'True'    Set Variable    ${new_variable}    Hello, World!
+    Log    ${new_variable}
+```
+
+
+### keyword 的用法，等同於 python 的 function，也可接參數
 
 ```
 *** Settings ***
