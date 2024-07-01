@@ -1,5 +1,33 @@
 https://docs.robotframework.org/docs/variables
 
+* **${EMPTY}**
+
+在Robot Framework中，${EMPTY}是一個特殊的變數，表示一個空的字串或空值。這在設置變數初始值或在需要明確指定空值的情況下很有用
+
+初始化變數：
+```
+${my_variable}=    Set Variable    ${EMPTY}
+```
+
+這個例子將${my_variable}設置為空的字串。
+
+條件設置變數：
+
+```
+${result}=    Run Keyword If    condition    Set Variable    ${EMPTY}
+```
+在這個例子中，${result}會在滿足某個條件時被設置為空的字串。
+
+清空變數值：
+
+```
+${my_variable}=    Set Variable    non_empty_value
+${my_variable}=    Set Variable    ${EMPTY}
+```
+這個例子展示了如何使用${EMPTY}來清空${my_variable}的值。
+
+${EMPTY}在Robot Framework中是一個方便的工具，用來管理和處理變數的空值情況，確保代碼的可讀性和一致性。
+
 * 設定 True/Flase
 
 ```
