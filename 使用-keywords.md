@@ -1,10 +1,10 @@
 ## Keyword And Ignore Error
 
- Keyword And Ignore Error：执行关键字，如果遇到错误，则忽略该错误并继续执行后续的关键字。
+ **Keyword And Ignore Error**：执行关键字，如果**遇到错误，则忽略该错误并继续执行后续的关键字**。
 
- Keyword And Return Status：执行关键字，如果执行成功，则返回True，否则返回False。
+ **Keyword And Return Status**：执行关键字，如果执行成功，则返回True，否则返回False。
 
- Keyword And Continue On Failure：执行关键字，如果遇到错误，则继续执行后续的关键字。
+ **Keyword And Continue On Failure**：执行关键字，如果**遇到错误，则继续执行后续的关键字**。
 
 ## 中途想跳出 Keyword 的方式
 
