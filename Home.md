@@ -10,7 +10,6 @@
     ${element_exists}=  Run Keyword And Return Status  Element Should Exist  css=.school-menu-tips
     Run Keyword If  ${element_exists}  執行自訂關鍵字
     Close Browser
-
 ```
 
 
