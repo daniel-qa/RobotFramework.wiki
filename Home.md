@@ -1,6 +1,21 @@
 ## [SeleniumLibrary](https://github.com/daniel-qa/RobotFramework/wiki/SeleniumLibrary)
 
 ***
+### 常用指令
+
+```
+*** Test Cases ***
+根據元素是否存在來執行關鍵字
+    Open Browser    https://example.com    chrome
+    ${element_exists}=  Run Keyword And Return Status  Element Should Exist  css=.school-menu-tips
+    Run Keyword If  ${element_exists}  執行自訂關鍵字
+    Close Browser
+
+```
+
+
+
+***
 
 * [安裝 robot-framework](https://github.com/daniel-qa/RobotFramework/wiki/%E5%AE%89%E8%A3%9D-robot-framework)
 > - [Console Debug](https://github.com/daniel-qa/RobotFramework/wiki/Console-Debug)
