@@ -13,7 +13,7 @@
 ```
 * 頁面不存在 DOM 才執行
 ```
-Page Should Not Contain Element
+Page Should Not Contain Element    css=.school-menu-tips
 ```
 
 
