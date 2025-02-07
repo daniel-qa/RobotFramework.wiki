@@ -11,6 +11,10 @@
     Run Keyword If  ${element_exists}  執行自訂關鍵字
     Close Browser
 ```
+* 頁面不存在 DOM 才執行
+```
+Page Should Not Contain Element
+```
 
 
 
