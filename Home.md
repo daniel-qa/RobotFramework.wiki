@@ -9,6 +9,7 @@
     Open Browser    https://example.com    chrome
     ${element_exists}=  Run Keyword And Return Status  Element Should Exist  css=.school-menu-tips
     Run Keyword If  ${element_exists}  執行自訂關鍵字
+    Capture Page Screenshot     # 截圖
     Close Browser
 ```
 * 頁面不存在 DOM 才執行
