@@ -1,3 +1,57 @@
+# 主題
+
+## 1 . 操作類別（What you want to do）
+
+### 開啟網頁與導覽
+
+開啟/關閉瀏覽器
+
+切換分頁 / iframe
+
+### 表單操作
+
+填寫輸入框
+
+點選按鈕
+
+上傳檔案
+
+### 選取與檢查
+
+下拉選單選擇
+
+勾選 checkbox / radio
+
+驗證元素是否出現 / 內容正確
+
+### 滑鼠與鍵盤動作
+
+hover、雙擊、拖曳
+
+* [拖曳](https://github.com/daniel-qa/RobotFramework/wiki/%E6%8B%96%E6%9B%B3)
+
+* [點擊](https://github.com/daniel-qa/RobotFramework/wiki/%E9%BB%9E%E6%93%8A)
+
+模擬按鍵輸入
+
+
+
+## 2 . 解決問題（Common issues you might face）
+
+元素定位不到怎麼辦？
+
+等待不到元素怎麼解？
+
+驗證頁面內容常失敗？
+
+如何 debug 測試流程？
+
+如何解析報告？
+
+
+
+***
+
 ## [SeleniumLibrary](https://github.com/daniel-qa/RobotFramework/wiki/SeleniumLibrary)
 
 ***
