@@ -38,7 +38,7 @@ hover、雙擊、拖曳
 
 ## 2 . 解決問題（Common issues you might face）
 
-元素定位不到怎麼辦？
+* [元素定位不到的形況](https://github.com/daniel-qa/RobotFramework/wiki/%E5%85%83%E7%B4%A0%E5%AE%9A%E4%BD%8D%E4%B8%8D%E5%88%B0%E7%9A%84%E5%BD%A2%E6%B3%81)
 
 等待不到元素怎麼解？
 
